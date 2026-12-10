@@ -38,7 +38,10 @@ class HFBackend:
             from transformers import BitsAndBytesConfig
             kw["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
                                                            bnb_4bit_compute_dtype=torch.bfloat16)
-        self.model = AutoModelForCausalLM.from_pretrained(model_id, **kw)
+        try:   # newer transformers may try to fetch optional hub "kernels"; we never want that
+            self.model = AutoModelForCausalLM.from_pretrained(model_id, use_kernels=False, **kw)
+        except TypeError:
+            self.model = AutoModelForCausalLM.from_pretrained(model_id, **kw)
         self.model.eval()
         self.name = model_id + (" [nf4]" if load_in_4bit else "")
         tokens.set_tokenizer(self.tok, model_id)
