@@ -1,0 +1,6 @@
+{system}
+
+Write the assistant's reply to the customer using ONLY these facts:
+{facts}
+Customer said: "{user}"
+Reply language: {language_instruction}

@@ -1,0 +1,34 @@
+digraph ServiceMate {
+  rankdir=LR; fontname="Helvetica"; node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, fillcolor="#F4F6F8", color="#5B6B7A"]; edge [fontname="Helvetica", fontsize=9, color="#5B6B7A"];
+  label="ServiceMate V07 - Appliance repair desk (Hinglish challenge)\nlabels = actual files / functions"; labelloc=t; fontsize=14;
+  user [label="Customer\n(English / Hinglish)", shape=ellipse, fillcolor="#E8F1FB"];
+  ui [label="CLI UI\nservicemate/app.py\nmain()", fillcolor="#E8F1FB"];
+  subgraph cluster_cm { label="Conversation manager - servicemate/agent.py  ServiceMate.handle()"; style="rounded"; color="#2E6DA4"; fontsize=11;
+    lang [label="Language detect + gloss\nlang.py detect() gloss()\nis_yes() / is_no()", fillcolor="#FFF4E0"];
+    nlu [label="Understand (structured JSON)\nnlu.py understand()\nTurnUnderstanding (pydantic)\nchecks + recovery ladder", fillcolor="#FFF4E0"];
+    ground [label="Date grounding (own improvement)\ndates.py resolve_date()/resolve_window()", fillcolor="#FFF4E0"];
+    route [label="Plan / route  _route()\nworkflow | router | agent\nslot filling _missing()", fillcolor="#EAF6EA"];
+    react [label="ReAct loop\nreact.py run()\nthink-act-observe, stop rules", fillcolor="#EAF6EA"];
+    base [label="Baseline (3c)\nbaseline.py run()\nplan-then-execute", fillcolor="#F0F0F0", style="rounded,dashed,filled"];
+    confirm [label="Confirm + execute\n_execute_pending()\nidempotency key", fillcolor="#EAF6EA"];
+    guard [label="Guard: no false success\n_guard() SUCCESS_CLAIM", fillcolor="#FDECEA"];
+    tpl [label="Reply templates EN/Hinglish\ntemplates.py t()", fillcolor="#EAF6EA"];
+    budget [label="Token budget\nbudget.py assemble()\npriority | fifo", fillcolor="#F3E8FB"];
+  }
+  llm [label="LLM backend\nllm.py chat()\nHF transformers (Qwen2.5-7B/3B)\n| Ollama | OpenAI-compat | mock", fillcolor="#E8F1FB"];
+  prompts [label="Prompts (separate files)\nprompts/system_v1|v2.txt\nnlu_*.txt react.txt", shape=note, fillcolor="#FFFFFF"];
+  tools [label="Tools - tools.py call()\nlist_appliances check_warranty find_slots\nget_visits get_policy\nWRITE: book_visit cancel_visit reschedule_visit\npydantic args, ownership, rules.py, retries", fillcolor="#FFF4E0"];
+  dbb [label="SQLite data/servicemate.db (db.py)\ncustomers appliances technicians\nslots visits idempotency", shape=cylinder, fillcolor="#FFFFFF"];
+  state [label="Conversation state\nstate.py ConversationState\n(table conversation_state, transcripts)\nsaved every turn + ReAct step", shape=cylinder, fillcolor="#FFFFFF"];
+  stm [label="Short-term memory\nstm.py build()\nwindow | summary", fillcolor="#F3E8FB"];
+  ltm [label="Long-term memory\nltm.py upsert_fact() add_episode()\nretrieve() hybrid|recency\nforget() audit() describe()\n(tables memory_facts, memory_episodes)", shape=cylinder, fillcolor="#F3E8FB"];
+  log [label="JSONL log (PII redacted)\nlogger.py log()\nlogs/*.jsonl -> experiments/analyze.py", shape=note, fillcolor="#FFFFFF"];
+  user -> ui -> lang -> nlu; nlu -> ground -> route; route -> react [label="book/cancel/reschedule"]; route -> base [style=dashed];
+  route -> tools [label="router: 1 read tool"]; react -> tools [label="read / stage"]; base -> tools [style=dashed];
+  route -> confirm [label="yes/haan"]; confirm -> tools [label="execute"]; tools -> dbb;
+  react -> guard; guard -> tpl; route -> tpl; tpl -> ui;
+  nlu -> llm; react -> llm; stm -> llm [label="summary"]; prompts -> llm [style=dotted];
+  budget -> react [label="packed context"]; stm -> budget; ltm -> budget; state -> route; route -> state; react -> state [label="scratchpad"];
+  confirm -> ltm [label="episodes"]; route -> ltm [label="consent / forget / recall"];
+  llm -> log [style=dotted]; tools -> log [style=dotted];
+}

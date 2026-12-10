@@ -1,0 +1,6 @@
+Summarise the earlier part of this customer-service conversation for the assistant's own use.
+Keep: appliance(s) and ids discussed, problem descriptions, dates/windows asked for, visit ids, decisions and open questions.
+Drop greetings and small talk. Max 60 words, plain English. Do not include phone numbers or addresses.
+Previous summary: {previous}
+Turns to add:
+{turns}

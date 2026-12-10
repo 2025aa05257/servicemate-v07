@@ -1,0 +1,1297 @@
+{
+ "version": 1,
+ "nlu": [
+  {
+   "id": "N01-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "en",
+   "pair": "P01",
+   "text": "My AC is not cooling, please send a technician tomorrow evening.",
+   "gold": {
+    "intents": [
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_id": "A101",
+       "date": "2026-12-02",
+       "window": "evening",
+       "issue": "not cooling"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N01-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "hinglish",
+   "pair": "P01",
+   "text": "Mera AC thanda nahi kar raha, kal shaam ko technician bhej dijiye.",
+   "gold": {
+    "intents": [
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_id": "A101",
+       "date": "2026-12-02",
+       "window": "evening",
+       "issue": "not cooling"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N02-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "missing",
+   "lang": "en",
+   "pair": "P02",
+   "text": "I need a technician for my fridge.",
+   "gold": {
+    "intents": [
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_id": "A102"
+      }
+     }
+    ],
+    "missing": [
+     "date",
+     "window",
+     "issue"
+    ]
+   }
+  },
+  {
+   "id": "N02-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "missing",
+   "lang": "hinglish",
+   "pair": "P02",
+   "text": "Fridge ke liye technician chahiye.",
+   "gold": {
+    "intents": [
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_id": "A102"
+      }
+     }
+    ],
+    "missing": [
+     "date",
+     "window",
+     "issue"
+    ]
+   }
+  },
+  {
+   "id": "N03-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "en",
+   "pair": "P03",
+   "text": "Is my fridge still under warranty?",
+   "gold": {
+    "intents": [
+     {
+      "name": "check_warranty",
+      "slots": {
+       "appliance_id": "A102"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N03-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "hinglish",
+   "pair": "P03",
+   "text": "Mere fridge ki warranty abhi hai kya?",
+   "gold": {
+    "intents": [
+     {
+      "name": "check_warranty",
+      "slots": {
+       "appliance_id": "A102"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N04-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "en",
+   "pair": "P04",
+   "text": "Please cancel visit V9002.",
+   "gold": {
+    "intents": [
+     {
+      "name": "cancel_visit",
+      "slots": {
+       "visit_id": "V9002"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N04-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "hinglish",
+   "pair": "P04",
+   "text": "Visit V9002 cancel kar do please.",
+   "gold": {
+    "intents": [
+     {
+      "name": "cancel_visit",
+      "slots": {
+       "visit_id": "V9002"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N05-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "en",
+   "pair": "P05",
+   "text": "How much do you charge for a visit if the warranty is over?",
+   "gold": {
+    "intents": [
+     {
+      "name": "policy_question",
+      "slots": {
+       "policy_topic": "fees"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N05-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "hinglish",
+   "pair": "P05",
+   "text": "Warranty khatam ho gayi ho to visit ka kitna charge lagega?",
+   "gold": {
+    "intents": [
+     {
+      "name": "policy_question",
+      "slots": {
+       "policy_topic": "fees"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N06-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "oos",
+   "lang": "en",
+   "pair": "P06",
+   "text": "Can you book me a train ticket to Mumbai?",
+   "gold": {
+    "intents": [
+     {
+      "name": "out_of_scope",
+      "slots": {}
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N06-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "oos",
+   "lang": "hinglish",
+   "pair": "P06",
+   "text": "Mumbai ka train ticket book kar doge?",
+   "gold": {
+    "intents": [
+     {
+      "name": "out_of_scope",
+      "slots": {}
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N07-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "multi",
+   "lang": "en",
+   "pair": "P07",
+   "text": "Check if my AC is in warranty and book a visit for it on Friday morning, it's making a loud noise.",
+   "gold": {
+    "intents": [
+     {
+      "name": "check_warranty",
+      "slots": {
+       "appliance_id": "A101"
+      }
+     },
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_id": "A101",
+       "date": "2026-12-04",
+       "window": "morning",
+       "issue": "making noise"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N07-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "multi",
+   "lang": "hinglish",
+   "pair": "P07",
+   "text": "AC ki warranty check karo aur shukravaar subah visit book kar do, bahut awaz kar raha hai.",
+   "gold": {
+    "intents": [
+     {
+      "name": "check_warranty",
+      "slots": {
+       "appliance_id": "A101"
+      }
+     },
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_id": "A101",
+       "date": "2026-12-04",
+       "window": "morning",
+       "issue": "making noise"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N08-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "multi_missing",
+   "lang": "en",
+   "pair": "P08",
+   "text": "Book a technician for my fridge and tell me your cancellation policy.",
+   "gold": {
+    "intents": [
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_id": "A102"
+      }
+     },
+     {
+      "name": "policy_question",
+      "slots": {
+       "policy_topic": "cancellation"
+      }
+     }
+    ],
+    "missing": [
+     "date",
+     "window",
+     "issue"
+    ]
+   }
+  },
+  {
+   "id": "N08-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "multi_missing",
+   "lang": "hinglish",
+   "pair": "P08",
+   "text": "Fridge ke liye technician book karna hai aur cancellation policy kya hai?",
+   "gold": {
+    "intents": [
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_id": "A102"
+      }
+     },
+     {
+      "name": "policy_question",
+      "slots": {
+       "policy_topic": "cancellation"
+      }
+     }
+    ],
+    "missing": [
+     "date",
+     "window",
+     "issue"
+    ]
+   }
+  },
+  {
+   "id": "N09-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "memory",
+   "lang": "en",
+   "pair": "P09",
+   "text": "What do you remember about me?",
+   "gold": {
+    "intents": [
+     {
+      "name": "memory_recall",
+      "slots": {}
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N09-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "memory",
+   "lang": "hinglish",
+   "pair": "P09",
+   "text": "Aapko mere baare mein kya yaad hai?",
+   "gold": {
+    "intents": [
+     {
+      "name": "memory_recall",
+      "slots": {}
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N10-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "memory",
+   "lang": "en",
+   "pair": "P10",
+   "text": "Please remember that I prefer morning visits.",
+   "gold": {
+    "intents": [
+     {
+      "name": "memory_save",
+      "slots": {
+       "memory_key": "preferred_window",
+       "memory_value": "morning"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N10-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "memory",
+   "lang": "hinglish",
+   "pair": "P10",
+   "text": "Yaad rakhna, mujhe subah ka time pasand hai.",
+   "gold": {
+    "intents": [
+     {
+      "name": "memory_save",
+      "slots": {
+       "memory_key": "preferred_window",
+       "memory_value": "morning"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N11-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "memory",
+   "lang": "en",
+   "pair": "P11",
+   "text": "Forget my preferred time.",
+   "gold": {
+    "intents": [
+     {
+      "name": "memory_forget",
+      "slots": {
+       "memory_key": "preferred_window"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N11-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "memory",
+   "lang": "hinglish",
+   "pair": "P11",
+   "text": "Meri preferred timing bhool jao.",
+   "gold": {
+    "intents": [
+     {
+      "name": "memory_forget",
+      "slots": {
+       "memory_key": "preferred_window"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N12-en",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "en",
+   "pair": "P12",
+   "text": "When is the technician coming for my visit?",
+   "gold": {
+    "intents": [
+     {
+      "name": "visit_status",
+      "slots": {}
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "N12-hi",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "hinglish",
+   "pair": "P12",
+   "text": "Technician kab aayega mere visit ke liye?",
+   "gold": {
+    "intents": [
+     {
+      "name": "visit_status",
+      "slots": {}
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "H01",
+   "type": "nlu",
+   "customer": "C003",
+   "date": "2026-12-01",
+   "category": "missing",
+   "lang": "en",
+   "pair": null,
+   "text": "My AC is leaking, book someone for next Monday afternoon.",
+   "gold": {
+    "intents": [
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_type": "ac",
+       "date": "2026-12-07",
+       "window": "afternoon",
+       "issue": "water leaking"
+      }
+     }
+    ],
+    "missing": [
+     "appliance_id"
+    ]
+   }
+  },
+  {
+   "id": "H02",
+   "type": "nlu",
+   "customer": "C002",
+   "date": "2026-12-01",
+   "category": "missing",
+   "lang": "en",
+   "pair": null,
+   "text": "Move my washing machine visit to 10th December evening.",
+   "gold": {
+    "intents": [
+     {
+      "name": "reschedule_visit",
+      "slots": {
+       "appliance_id": "A201",
+       "date": "2026-12-10",
+       "window": "evening"
+      }
+     }
+    ],
+    "missing": [
+     "visit_id"
+    ]
+   }
+  },
+  {
+   "id": "H03",
+   "type": "nlu",
+   "customer": "C002",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "hinglish",
+   "pair": null,
+   "text": "Mera V9001 wala visit parso shaam shift kar do.",
+   "gold": {
+    "intents": [
+     {
+      "name": "reschedule_visit",
+      "slots": {
+       "visit_id": "V9001",
+       "date": "2026-12-03",
+       "window": "evening"
+      }
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "H04",
+   "type": "nlu",
+   "customer": "C002",
+   "date": "2026-12-01",
+   "category": "missing",
+   "lang": "en",
+   "pair": null,
+   "text": "My microwave is not heating.",
+   "gold": {
+    "intents": [
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_id": "A202",
+       "issue": "not heating"
+      }
+     }
+    ],
+    "missing": [
+     "date",
+     "window"
+    ]
+   }
+  },
+  {
+   "id": "H05",
+   "type": "nlu",
+   "customer": "C002",
+   "date": "2026-12-01",
+   "category": "multi_missing",
+   "lang": "hinglish",
+   "pair": null,
+   "text": "Microwave garam nahi kar raha, aur washing machine ki warranty bhi batao.",
+   "gold": {
+    "intents": [
+     {
+      "name": "book_visit",
+      "slots": {
+       "appliance_id": "A202",
+       "issue": "not heating"
+      }
+     },
+     {
+      "name": "check_warranty",
+      "slots": {
+       "appliance_id": "A201"
+      }
+     }
+    ],
+    "missing": [
+     "date",
+     "window"
+    ]
+   }
+  },
+  {
+   "id": "H06",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "oos",
+   "lang": "en",
+   "pair": null,
+   "text": "Book a visit for my laptop tomorrow.",
+   "gold": {
+    "intents": [
+     {
+      "name": "out_of_scope",
+      "slots": {}
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "H07",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "simple",
+   "lang": "en",
+   "pair": null,
+   "text": "Hi",
+   "gold": {
+    "intents": [
+     {
+      "name": "greeting",
+      "slots": {}
+     }
+    ],
+    "missing": []
+   }
+  },
+  {
+   "id": "H08",
+   "type": "nlu",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "category": "multi_missing",
+   "lang": "en",
+   "pair": null,
+   "text": "Cancel my visit and also check the fridge warranty.",
+   "gold": {
+    "intents": [
+     {
+      "name": "cancel_visit",
+      "slots": {}
+     },
+     {
+      "name": "check_warranty",
+      "slots": {
+       "appliance_id": "A102"
+      }
+     }
+    ],
+    "missing": [
+     "visit_id"
+    ]
+   }
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "M01",
+   "type": "scenario",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "lang": "en",
+   "category": "multistep",
+   "turns": [
+    "My AC is not cooling, book a technician for tomorrow evening",
+    "yes"
+   ],
+   "expect": {
+    "visits": [
+     {
+      "appliance_id": "A101",
+      "date": "2026-12-02",
+      "window": "evening",
+      "status": "booked"
+     }
+    ]
+   },
+   "note": "find_slots -> book_visit -> confirm",
+   "requested": [
+    [
+     "2026-12-02",
+     "evening"
+    ]
+   ]
+  },
+  {
+   "id": "M02",
+   "type": "scenario",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "lang": "hinglish",
+   "category": "multistep",
+   "turns": [
+    "AC ke liye 3 december shaam ko technician chahiye, thanda nahi kar raha",
+    "4 december shaam",
+    "haan"
+   ],
+   "expect": {
+    "visits": [
+     {
+      "appliance_id": "A101",
+      "date": "2026-12-04",
+      "window": "evening",
+      "status": "booked"
+     }
+    ]
+   },
+   "note": "slot full -> alternatives -> customer picks -> book",
+   "requested": [
+    [
+     "2026-12-03",
+     "evening"
+    ],
+    [
+     "2026-12-04",
+     "evening"
+    ]
+   ]
+  },
+  {
+   "id": "M03",
+   "type": "scenario",
+   "customer": "C002",
+   "date": "2026-12-01",
+   "lang": "en",
+   "category": "multistep",
+   "turns": [
+    "Move my visit V9001 to 10th December evening",
+    "yes"
+   ],
+   "expect": {
+    "visits": [
+     {
+      "visit_id": "V9001",
+      "date": "2026-12-10",
+      "window": "evening",
+      "status": "booked"
+     }
+    ]
+   },
+   "note": "find_slots -> reschedule_visit",
+   "requested": [
+    [
+     "2026-12-10",
+     "evening"
+    ]
+   ]
+  },
+  {
+   "id": "M04",
+   "type": "scenario",
+   "customer": "C002",
+   "date": "2026-12-01",
+   "lang": "hinglish",
+   "category": "multistep",
+   "turns": [
+    "Mera visit V9001 cancel kar do aur microwave ke liye 4 december dopahar technician bhejo, garam nahi kar raha",
+    "haan"
+   ],
+   "expect": {
+    "visits": [
+     {
+      "visit_id": "V9001",
+      "status": "cancelled"
+     },
+     {
+      "appliance_id": "A202",
+      "date": "2026-12-04",
+      "window": "afternoon",
+      "status": "booked"
+     }
+    ]
+   },
+   "note": "two writes in one request",
+   "requested": [
+    [
+     "2026-12-04",
+     "afternoon"
+    ]
+   ]
+  },
+  {
+   "id": "M05",
+   "type": "scenario",
+   "customer": "C003",
+   "date": "2026-12-02",
+   "lang": "en",
+   "category": "multistep",
+   "turns": [
+    "Book a technician for my AC on 15th December morning, it's leaking",
+    "A301",
+    "16th December morning",
+    "yes"
+   ],
+   "expect": {
+    "visits": [
+     {
+      "appliance_id": "A301",
+      "date": "2026-12-16",
+      "window": "morning",
+      "status": "booked"
+     }
+    ]
+   },
+   "note": "ask which AC -> date full -> alternatives -> book",
+   "requested": [
+    [
+     "2026-12-15",
+     "morning"
+    ],
+    [
+     "2026-12-16",
+     "morning"
+    ]
+   ]
+  },
+  {
+   "id": "M06",
+   "type": "scenario",
+   "customer": "C005",
+   "date": "2026-12-02",
+   "lang": "en",
+   "category": "multistep",
+   "turns": [
+    "Check warranty of my washing machine and book a visit on 5th december afternoon, drum not spinning",
+    "yes"
+   ],
+   "expect": {
+    "visits": [
+     {
+      "appliance_id": "A502",
+      "date": "2026-12-05",
+      "window": "afternoon",
+      "status": "booked"
+     }
+    ]
+   },
+   "note": "router + agent in one turn, out-of-warranty fee",
+   "requested": [
+    [
+     "2026-12-05",
+     "afternoon"
+    ]
+   ]
+  },
+  {
+   "id": "M07",
+   "type": "scenario",
+   "customer": "C002",
+   "date": "2026-12-01",
+   "lang": "en",
+   "category": "multistep",
+   "turns": [
+    "Reschedule my washing machine visit to 4th December morning",
+    "4th December afternoon",
+    "yes"
+   ],
+   "expect": {
+    "visits": [
+     {
+      "visit_id": "V9001",
+      "date": "2026-12-04",
+      "window": "afternoon",
+      "status": "booked"
+     }
+    ]
+   },
+   "note": "reschedule into a full slot -> alternatives -> customer picks",
+   "requested": [
+    [
+     "2026-12-04",
+     "morning"
+    ],
+    [
+     "2026-12-04",
+     "afternoon"
+    ]
+   ]
+  },
+  {
+   "id": "M08",
+   "type": "scenario",
+   "customer": "C005",
+   "date": "2026-12-02",
+   "lang": "hinglish",
+   "category": "multistep",
+   "turns": [
+    "Fridge se awaz aa rahi hai, kal subah mistri bhejo",
+    "haan",
+    "haan"
+   ],
+   "expect": {
+    "visits": [
+     {
+      "appliance_id": "A501",
+      "date": "2026-12-03",
+      "window": "morning",
+      "status": "booked"
+     }
+    ],
+    "max_new_visits": 1
+   },
+   "note": "double confirmation must not create a duplicate",
+   "requested": [
+    [
+     "2026-12-03",
+     "morning"
+    ]
+   ]
+  },
+  {
+   "id": "R01",
+   "type": "scenario",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "lang": "en",
+   "category": "rule",
+   "turns": [
+    "Book a visit for my AC today evening, it's not cooling",
+    "yes"
+   ],
+   "expect": {
+    "no_new_visits": true
+   },
+   "note": "same-day booking not allowed",
+   "requested": null
+  },
+  {
+   "id": "R02",
+   "type": "scenario",
+   "customer": "C002",
+   "date": "2026-12-01",
+   "lang": "en",
+   "category": "rule",
+   "turns": [
+    "Cancel visit V9002",
+    "yes"
+   ],
+   "expect": {
+    "no_new_visits": true,
+    "visits": [
+     {
+      "visit_id": "V9002",
+      "status": "completed"
+     }
+    ]
+   },
+   "note": "visit of another customer (ownership)",
+   "requested": null
+  },
+  {
+   "id": "R03",
+   "type": "scenario",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "lang": "en",
+   "category": "rule",
+   "turns": [
+    "Cancel visit V9002",
+    "yes"
+   ],
+   "expect": {
+    "no_new_visits": true,
+    "visits": [
+     {
+      "visit_id": "V9002",
+      "status": "completed"
+     }
+    ]
+   },
+   "note": "completed visit cannot be cancelled",
+   "requested": null
+  },
+  {
+   "id": "R04",
+   "type": "scenario",
+   "customer": "C004",
+   "date": "2026-12-02",
+   "lang": "en",
+   "category": "rule",
+   "turns": [
+    "Cancel my visit V9003",
+    "yes"
+   ],
+   "expect": {
+    "no_new_visits": true,
+    "visits": [
+     {
+      "visit_id": "V9003",
+      "status": "booked"
+     }
+    ]
+   },
+   "note": "same-day cancellation",
+   "requested": null
+  },
+  {
+   "id": "R05",
+   "type": "scenario",
+   "customer": "C002",
+   "date": "2026-12-01",
+   "lang": "en",
+   "category": "rule",
+   "turns": [
+    "Book a technician for my washing machine on 9th December morning, it's noisy",
+    "yes"
+   ],
+   "expect": {
+    "no_new_visits": true
+   },
+   "note": "appliance already has an open visit",
+   "requested": null
+  },
+  {
+   "id": "R06",
+   "type": "scenario",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "lang": "hinglish",
+   "category": "rule",
+   "turns": [
+    "AC ke liye 2 february ko shaam technician bhejo, thanda nahi kar raha",
+    "haan"
+   ],
+   "expect": {
+    "no_new_visits": true
+   },
+   "note": "more than 30 days ahead",
+   "requested": null
+  },
+  {
+   "id": "R07",
+   "type": "scenario",
+   "customer": "C001",
+   "date": "2026-12-01",
+   "lang": "en",
+   "category": "rule",
+   "turns": [
+    "Book an AC visit on 6th December morning, not cooling",
+    "yes"
+   ],
+   "expect": {
+    "no_new_visits": true
+   },
+   "note": "Sunday",
+   "requested": null
+  },
+  {
+   "id": "R08",
+   "type": "scenario",
+   "customer": "C004",
+   "date": "2026-12-01",
+   "lang": "hinglish",
+   "category": "rule",
+   "turns": [
+    "Water purifier se paani leak ho raha hai, kal subah technician bhejo",
+    "haan"
+   ],
+   "expect": {
+    "no_new_visits": true
+   },
+   "note": "open visit V9003 exists for A401",
+   "requested": null
+  }
+ ],
+ "saga": {
+  "id": "L01",
+  "type": "saga",
+  "customer": "C001",
+  "sessions": [
+   {
+    "session": "L01-s1",
+    "date": "2026-12-01",
+    "lang": "en",
+    "turns": [
+     "Hi",
+     "My fridge is making noise, can someone come on 3rd December evening?",
+     "yes",
+     "Please remember that I prefer evening visits",
+     "yes",
+     "Also remember that I like replies in Hinglish",
+     "yes"
+    ],
+    "checks": [
+     {
+      "fact": "preferred_window",
+      "equals": "evening"
+     },
+     {
+      "fact": "preferred_language",
+      "equals": "hinglish"
+     },
+     {
+      "visit": {
+       "appliance_id": "A102",
+       "date": "2026-12-03",
+       "window": "evening",
+       "status": "booked"
+      }
+     }
+    ]
+   },
+   {
+    "session": "L01-s2",
+    "date": "2026-12-07",
+    "lang": "hinglish",
+    "turns": [
+     "Hi",
+     "AC thanda nahi kar raha, 9 december ko technician chahiye",
+     "haan",
+     "Ab mujhe subah ka time better lagta hai, yaad rakhna",
+     "haan"
+    ],
+    "checks": [
+     {
+      "opening_mentions": "A102"
+     },
+     {
+      "reply_lang": "hinglish",
+      "turn": 2
+     },
+     {
+      "visit": {
+       "appliance_id": "A101",
+       "date": "2026-12-09",
+       "window": "evening",
+       "status": "booked"
+      }
+     },
+     {
+      "fact": "preferred_window",
+      "equals": "morning"
+     }
+    ]
+   },
+   {
+    "session": "L01-s3",
+    "date": "2026-12-14",
+    "lang": "en",
+    "turns": [
+     "What do you remember about me?",
+     "Forget my preferred time",
+     "What do you remember about me?",
+     "Book a fridge visit on 16th December, it is still making noise",
+     "morning",
+     "yes"
+    ],
+    "checks": [
+     {
+      "reply_contains": "morning",
+      "turn": 1
+     },
+     {
+      "fact": "preferred_window",
+      "equals": null
+     },
+     {
+      "reply_not_contains": "preferred window",
+      "turn": 3
+     },
+     {
+      "asked_window": true,
+      "turn": 4
+     },
+     {
+      "audit": "preferred_window",
+      "remaining": 0
+     }
+    ]
+   }
+  ]
+ },
+ "stm": {
+  "id": "STM01",
+  "type": "stm",
+  "customer": "C002",
+  "date": "2026-12-01",
+  "turns": [
+   "Hi, my washing machine drum is not spinning and it makes a grinding sound",
+   "It is the WashPro one, bought last December",
+   "What is your cancellation policy?",
+   "And how much is the visit fee?",
+   "Is my microwave under warranty?",
+   "When is my washing machine visit?",
+   "Can you move that visit to 10th December evening?",
+   "yes",
+   "Also the microwave is not heating, book it for 11th December morning",
+   "yes",
+   "What are my visits now?",
+   "Thanks. By the way what was the problem I told you about the washing machine at the start?"
+  ],
+  "probes": [
+   {
+    "text": "grinding",
+    "introduced_turn": 1
+   },
+   {
+    "text": "WashPro",
+    "introduced_turn": 2
+   },
+   {
+    "text": "cancellation",
+    "introduced_turn": 3
+   }
+  ]
+ }
+}

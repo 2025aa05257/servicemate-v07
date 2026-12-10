@@ -1,0 +1,10 @@
+{system}
+
+Plan ALL tool calls needed for the customer's goal in one go (no observations will be shown to you).
+Tools:
+{tools}
+Customer goal: {goal}
+Known context:
+{context}
+To use a value from an earlier call's result write "<from:N.first_slot>" (first available slot_id of call N, 1-based).
+Return ONLY JSON: {{"plan": [{{"action": "<tool>", "action_input": {{...}}}}, ...], "final_answer": "<reply to the customer>"}}
