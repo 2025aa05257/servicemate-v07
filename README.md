@@ -37,6 +37,7 @@ The synthetic customers are C001 to C005 (see `data/seed_data.json`). Customers 
 
 ```bash
 bash experiments/run_all.sh            # full suite on GPU -> logs/final.jsonl -> results/tables.md
+bash experiments/run_fast.sh           # deadline version (fewer repeats); 'A' / 'B' halves can run in parallel
 python -m experiments.analyze --log logs/final.jsonl --lifecycle <session_id>   # rebuild tables + a lifecycle trace
 ```
 | Task | Command (see `experiments/run.py`) | exp tag in log |
