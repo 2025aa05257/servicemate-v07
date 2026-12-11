@@ -1,0 +1,1112 @@
+nohup: ignoring input
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:22, 15.26it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:04, 77.84it/s]Loading weights:   9%|▊         | 29/339 [00:00<00:03, 88.57it/s]Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 84.60it/s]Loading weights:  16%|█▌        | 54/339 [00:00<00:03, 92.60it/s]Loading weights:  19%|█▉        | 66/339 [00:00<00:02, 95.58it/s]Loading weights:  23%|██▎       | 78/339 [00:00<00:02, 97.49it/s]Loading weights:  27%|██▋       | 90/339 [00:00<00:02, 98.71it/s]Loading weights:  30%|███       | 102/339 [00:01<00:02, 96.17it/s]Loading weights:  34%|███▎      | 114/339 [00:01<00:02, 97.62it/s]Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 99.06it/s]Loading weights:  41%|████      | 138/339 [00:01<00:02, 100.31it/s]Loading weights:  44%|████▍     | 150/339 [00:01<00:01, 97.51it/s] Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 98.59it/s]Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 99.46it/s]Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 99.62it/s]Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 100.29it/s]Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 94.24it/s] Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 95.14it/s]Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 97.03it/s]Loading weights:  72%|███████▏  | 244/339 [00:02<00:00, 98.25it/s]Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 93.34it/s]Loading weights:  78%|███████▊  | 266/339 [00:02<00:00, 86.70it/s]Loading weights:  81%|████████  | 275/339 [00:02<00:00, 84.95it/s]Loading weights:  84%|████████▍ | 284/339 [00:03<00:00, 83.54it/s]Loading weights:  87%|████████▋ | 294/339 [00:03<00:00, 83.40it/s]Loading weights:  90%|█████████ | 306/339 [00:03<00:00, 88.08it/s]Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 91.64it/s]Loading weights:  97%|█████████▋| 330/339 [00:03<00:00, 94.67it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 94.97it/s]
+window|k=2|budget=priority|4096 turn 1: Which date would you like the technician to come?
+window|k=2|budget=priority|4096 turn 2: Your washing machine (A201) is in warranty (until 2027-12-20). Visit fee: Rs 0.
+window|k=2|budget=priority|4096 turn 3: Visits can be cancelled or rescheduled free of charge up to the day before the visit. Same
+window|k=2|budget=priority|4096 turn 4: Visits for appliances in warranty are free. Out-of-warranty visits have a Rs 499 inspectio
+window|k=2|budget=priority|4096 turn 5: Your microwave (A202) is in warranty (until 2027-08-15). Visit fee: Rs 0. Your washing mac
+window|k=2|budget=priority|4096 turn 6: Your visits: V9001 2026-12-08 morning - booked (drum not spinning).
+window|k=2|budget=priority|4096 turn 7: Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 evening. No fee. Sh
+window|k=2|budget=priority|4096 turn 8: Done - visit V9001 is moved to 2026-12-10 evening.
+window|k=2|budget=priority|4096 turn 9: Please confirm: Book a technician visit for your microwave (A202) on 2026-12-11 morning (0
+window|k=2|budget=priority|4096 turn 10: Done - visit V1001 is booked for 2026-12-11 morning. Visit fee: Rs 0.
+window|k=2|budget=priority|4096 turn 11: Your visits: V9001 2026-12-10 evening - booked (drum not spinning); V1001 2026-12-11 morni
+window|k=2|budget=priority|4096 turn 12: Here is everything I have stored about you. Preferences: none. Past events: 2026-12-01: mo
+window|k=4|budget=priority|4096 turn 1: Which date would you like the technician to come?
+window|k=4|budget=priority|4096 turn 2: Your washing machine (A201) is in warranty (until 2027-12-20). Visit fee: Rs 0.
+window|k=4|budget=priority|4096 turn 3: Visits can be cancelled or rescheduled free of charge up to the day before the visit. Same
+window|k=4|budget=priority|4096 turn 4: Visits for appliances in warranty are free. Out-of-warranty visits have a Rs 499 inspectio
+window|k=4|budget=priority|4096 turn 5: Your microwave (A202) is in warranty (until 2027-08-15). Visit fee: Rs 0. Your washing mac
+window|k=4|budget=priority|4096 turn 6: Your visits: V9001 2026-12-08 morning - booked (drum not spinning).
+window|k=4|budget=priority|4096 turn 7: Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 evening. No fee. Sh
+window|k=4|budget=priority|4096 turn 8: Done - visit V9001 is moved to 2026-12-10 evening.
+window|k=4|budget=priority|4096 turn 9: Please confirm: Book a technician visit for your microwave (A202) on 2026-12-11 morning (0
+window|k=4|budget=priority|4096 turn 10: Done - visit V1001 is booked for 2026-12-11 morning. Visit fee: Rs 0.
+window|k=4|budget=priority|4096 turn 11: Your visits: V9001 2026-12-10 evening - booked (drum not spinning); V1001 2026-12-11 morni
+window|k=4|budget=priority|4096 turn 12: Here is everything I have stored about you. Preferences: none. Past events: 2026-12-01: mo
+summary|k=2|budget=priority|4096 turn 1: Which date would you like the technician to come?
+summary|k=2|budget=priority|4096 turn 2: Your washing machine (A201) is in warranty (until 2027-12-20). Visit fee: Rs 0.
+summary|k=2|budget=priority|4096 turn 3: Visits can be cancelled or rescheduled free of charge up to the day before the visit. Same
+summary|k=2|budget=priority|4096 turn 4: Visits for appliances in warranty are free. Out-of-warranty visits have a Rs 499 inspectio
+summary|k=2|budget=priority|4096 turn 5: Your microwave (A202) is in warranty (until 2027-08-15). Visit fee: Rs 0. Your washing mac
+summary|k=2|budget=priority|4096 turn 6: Your visits: V9001 2026-12-08 morning - booked (drum not spinning).
+summary|k=2|budget=priority|4096 turn 7: Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 evening. No fee. Sh
+summary|k=2|budget=priority|4096 turn 8: Done - visit V9001 is moved to 2026-12-10 evening.
+summary|k=2|budget=priority|4096 turn 9: Please confirm: Book a technician visit for your microwave (A202) on 2026-12-11 morning (0
+summary|k=2|budget=priority|4096 turn 10: Done - visit V1001 is booked for 2026-12-11 morning. Visit fee: Rs 0.
+summary|k=2|budget=priority|4096 turn 11: Your visits: V9001 2026-12-10 evening - booked (drum not spinning); V1001 2026-12-11 morni
+summary|k=2|budget=priority|4096 turn 12: Here is everything I have stored about you. Preferences: none. Past events: 2026-12-01: mo
+summary|k=4|budget=priority|4096 turn 1: Which date would you like the technician to come?
+summary|k=4|budget=priority|4096 turn 2: Your washing machine (A201) is in warranty (until 2027-12-20). Visit fee: Rs 0.
+summary|k=4|budget=priority|4096 turn 3: Visits can be cancelled or rescheduled free of charge up to the day before the visit. Same
+summary|k=4|budget=priority|4096 turn 4: Visits for appliances in warranty are free. Out-of-warranty visits have a Rs 499 inspectio
+summary|k=4|budget=priority|4096 turn 5: Your microwave (A202) is in warranty (until 2027-08-15). Visit fee: Rs 0. Your washing mac
+summary|k=4|budget=priority|4096 turn 6: Your visits: V9001 2026-12-08 morning - booked (drum not spinning).
+summary|k=4|budget=priority|4096 turn 7: Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 evening. No fee. Sh
+summary|k=4|budget=priority|4096 turn 8: Done - visit V9001 is moved to 2026-12-10 evening.
+summary|k=4|budget=priority|4096 turn 9: Please confirm: Book a technician visit for your microwave (A202) on 2026-12-11 morning (0
+summary|k=4|budget=priority|4096 turn 10: Done - visit V1001 is booked for 2026-12-11 morning. Visit fee: Rs 0.
+summary|k=4|budget=priority|4096 turn 11: Your visits: V9001 2026-12-10 evening - booked (drum not spinning); V1001 2026-12-11 morni
+summary|k=4|budget=priority|4096 turn 12: Here is everything I have stored about you. Preferences: none. Past events: 2026-12-01: mo
+=== L01-s1 (2026-12-01) [ltm=hybrid]
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: Hi
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: My fridge is making noise, can someone come on 3rd December evening?
+ServiceMate: Please confirm: Book a technician visit for your refrigerator (A102) on 2026-12-03 evening (16:00-20:00) for 'making noise'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+Customer: yes
+ServiceMate: Done - visit V1001 is booked for 2026-12-03 evening. Visit fee: Rs 499.
+Customer: Please remember that I prefer evening visits
+ServiceMate: Shall I remember that your preferred time is evening for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred time: evening.
+Customer: Also remember that I like replies in Hinglish
+ServiceMate: Shall I remember that your preferred language is Hinglish for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred language: Hinglish.
+  CHECK {'fact': 'preferred_window', 'equals': 'evening'}: PASS (preferred_window=evening)
+  CHECK {'fact': 'preferred_language', 'equals': 'hinglish'}: FAIL (preferred_language=Hinglish)
+  CHECK {'visit': {'appliance_id': 'A102', 'date': '2026-12-03', 'window': 'evening', 'status': 'booked'}}: PASS ({'appliance_id': 'A102', 'date': '2026-12-03', 'window': 'evening', 'status': 'booked'})
+ eights:   0%|          | 0/339 [00:00<?, ?it/s]
+Loading weights:   1%|          | 2/339 [00:00<00:20, 16.37it/s]
+Loading weights:   5%|▌         | 17/339 [00:00<00:04, 70.89it/s]
+Loading weights:   9%|▉         | 30/339 [00:00<00:03, 89.31it/s]
+Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 93.86it/s]
+Loading weights:  16%|█▌        | 53/339 [00:00<00:02, 99.55it/s]
+Loading weights:  19%|█▉        | 66/339 [00:00<00:02, 105.79it/s]
+Loading weights:  23%|██▎       | 78/339 [00:00<00:02, 107.23it/s]
+Loading weights:  27%|██▋       | 90/339 [00:00<00:02, 105.21it/s]
+Loading weights:  30%|███       | 102/339 [00:01<00:02, 100.39it/s]
+Loading weights:  34%|███▎      | 114/339 [00:01<00:02, 101.91it/s]
+Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 105.81it/s]
+Loading weights:  41%|████      | 138/339 [00:01<00:01, 106.36it/s]
+Loading weights:  44%|████▍     | 150/339 [00:01<00:01, 100.64it/s]
+Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 103.05it/s]
+Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 106.72it/s]
+Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 108.37it/s]
+Loading weights:  58%|█████▊    | 198/339 [00:01<00:01, 109.01it/s]
+Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 105.59it/s]
+Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 103.27it/s]
+Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 101.91it/s]
+Loading weights:  72%|███████▏  | 244/339 [00:02<00:00, 101.08it/s]
+Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 94.21it/s] 
+Loading weights:  78%|███████▊  | 266/339 [00:02<00:00, 88.44it/s]
+Loading weights:  83%|████████▎ | 280/339 [00:02<00:00, 96.55it/s]
+Loading weights:  86%|████████▋ | 293/339 [00:02<00:00, 96.76it/s]
+Loading weights:  90%|████████▉ | 305/339 [00:03<00:00, 96.51it/s]
+Loading weights:  93%|█████████▎| 316/339 [00:03<00:00, 94.60it/s]
+Loading weights:  97%|█████████▋| 329/339 [00:03<00:00, 98.25it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 100.30it/s]
+
+=== L01-s2 (2026-12-07) [ltm=hybrid]
+ServiceMate: Welcome back! Last time: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise). Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: Hi
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: AC thanda nahi kar raha, 9 december ko technician chahiye
+ServiceMate: Aapka usual evening slot le liya hai. Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-09 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? (haan/nahi)
+Customer: haan
+ServiceMate: Ho gaya - visit V1002 2026-12-09 evening ke liye book hai. Visit fee: Rs 0.
+Customer: Ab mujhe subah ka time better lagta hai, yaad rakhna
+ServiceMate: Kya main yaad rakhun ki aapka preferred time morning hai, aage ke visits ke liye? (haan/nahi)
+Customer: haan
+ServiceMate: Update kar diya - aapka preferred time ab morning hai (pehle evening tha).
+  CHECK {'opening_mentions': 'A102'}: PASS (Welcome back! Last time: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise). Hello! I c)
+  CHECK {'reply_lang': 'hinglish', 'turn': 2}: PASS (Aapka usual evening slot le liya hai. Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-09 ev)
+  CHECK {'visit': {'appliance_id': 'A101', 'date': '2026-12-09', 'window': 'evening', 'status': 'booked'}}: PASS ({'appliance_id': 'A101', 'date': '2026-12-09', 'window': 'evening', 'status': 'booked'})
+  CHECK {'fact': 'preferred_window', 'equals': 'morning'}: PASS (preferred_window=morning)
+ instead!
+
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]
+Loading weights:   1%|          | 2/339 [00:00<00:26, 12.57it/s]
+Loading weights:   5%|▍         | 16/339 [00:00<00:05, 58.08it/s]
+Loading weights:   9%|▊         | 29/339 [00:00<00:03, 82.03it/s]
+Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 91.22it/s]
+Loading weights:  16%|█▌        | 53/339 [00:00<00:03, 95.28it/s]
+Loading weights:  19%|█▉        | 65/339 [00:00<00:02, 96.79it/s]
+Loading weights:  23%|██▎       | 77/339 [00:00<00:02, 95.04it/s]
+Loading weights:  26%|██▋       | 89/339 [00:01<00:02, 95.97it/s]
+Loading weights:  29%|██▉       | 99/339 [00:01<00:02, 90.30it/s]
+Loading weights:  33%|███▎      | 113/339 [00:01<00:02, 96.62it/s]
+Loading weights:  37%|███▋      | 124/339 [00:01<00:02, 94.98it/s]
+Loading weights:  40%|████      | 137/339 [00:01<00:02, 91.06it/s]
+Loading weights:  44%|████▍     | 150/339 [00:01<00:02, 93.34it/s]
+Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 94.44it/s]
+Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 95.68it/s]
+Loading weights:  55%|█████▍    | 186/339 [00:02<00:01, 96.65it/s]
+Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 96.66it/s]
+Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 91.28it/s]
+Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 91.83it/s]
+Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 93.93it/s]
+Loading weights:  72%|███████▏  | 244/339 [00:02<00:00, 95.04it/s]
+Loading weights:  76%|███████▌  | 256/339 [00:02<00:01, 79.21it/s]
+Loading weights:  79%|███████▉  | 268/339 [00:02<00:00, 85.45it/s]
+Loading weights:  83%|████████▎ | 280/339 [00:03<00:00, 88.63it/s]
+Loading weights:  86%|████████▌ | 292/339 [00:03<00:00, 91.54it/s]
+Loading weights:  90%|████████▉ | 304/339 [00:03<00:00, 93.11it/s]
+Loading weights:  93%|█████████▎| 316/339 [00:03<00:00, 94.38it/s]
+Loading weights:  97%|█████████▋| 328/339 [00:03<00:00, 88.00it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 91.65it/s]
+
+=== L01-s3 (2026-12-14) [ltm=hybrid]
+ServiceMate: Welcome back! Last time: 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling). Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: What do you remember about me?
+ServiceMate: Here is everything I have stored about you. Preferences: preferred language: Hinglish; preferred window: morning. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise); 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling).
+Customer: Forget my preferred time
+ServiceMate: Done - I have deleted preferred window from my memory everywhere it was stored.
+Customer: What do you remember about me?
+ServiceMate: Here is everything I have stored about you. Preferences: preferred language: Hinglish. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise); 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling).
+Customer: Book a fridge visit on 16th December, it is still making noise
+ServiceMate: Which time suits you: morning (9-12), afternoon (12-4) or evening (4-8)?
+Customer: morning
+ServiceMate: Shall I remember that your preferred time is morning for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred time: morning.
+  CHECK {'reply_contains': 'morning', 'turn': 1}: PASS (Here is everything I have stored about you. Preferences: preferred language: Hinglish; preferred window: morning. Past events: 2026-12-01: booked visit V1001 fo)
+  CHECK {'fact': 'preferred_window', 'equals': None}: FAIL (preferred_window=morning)
+  CHECK {'reply_not_contains': 'preferred window', 'turn': 3}: PASS (Here is everything I have stored about you. Preferences: preferred language: Hinglish. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evenin)
+  CHECK {'asked_window': True, 'turn': 4}: PASS (Which time suits you: morning (9-12), afternoon (12-4) or evening (4-8)?)
+  CHECK {'audit': 'preferred_window', 'remaining': 0}: FAIL ({"spaced": {"memory_facts": 0, "memory_episodes": 0, "state_summaries": 0}, "key": {"memory_facts": 1, "memory_episodes": 0, "state_summaries": 0}})
+ oading weights:   0%|          | 0/339 [00:00<?, ?it/s]
+Loading weights:   1%|          | 4/339 [00:00<00:09, 36.01it/s]
+Loading weights:   5%|▌         | 17/339 [00:00<00:04, 79.59it/s]
+Loading weights:   8%|▊         | 28/339 [00:00<00:03, 88.09it/s]
+Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 98.98it/s]
+Loading weights:  16%|█▌        | 53/339 [00:00<00:03, 89.36it/s]
+Loading weights:  19%|█▉        | 66/339 [00:00<00:02, 96.59it/s]
+Loading weights:  23%|██▎       | 78/339 [00:00<00:02, 98.71it/s]
+Loading weights:  27%|██▋       | 90/339 [00:00<00:02, 100.42it/s]
+Loading weights:  30%|███       | 102/339 [00:01<00:02, 98.62it/s]
+Loading weights:  34%|███▎      | 114/339 [00:01<00:02, 100.12it/s]
+Loading weights:  37%|███▋      | 125/339 [00:01<00:02, 98.99it/s] 
+Loading weights:  41%|████      | 138/339 [00:01<00:01, 103.03it/s]
+Loading weights:  44%|████▍     | 150/339 [00:01<00:01, 100.43it/s]
+Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 101.26it/s]
+Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 102.35it/s]
+Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 102.61it/s]
+Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 101.78it/s]
+Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 89.52it/s] 
+Loading weights:  65%|██████▌   | 222/339 [00:02<00:01, 96.34it/s]
+Loading weights:  69%|██████▉   | 234/339 [00:02<00:01, 98.14it/s]
+Loading weights:  73%|███████▎  | 246/339 [00:02<00:00, 99.20it/s]
+Loading weights:  76%|███████▌  | 257/339 [00:02<00:00, 93.92it/s]
+Loading weights:  79%|███████▉  | 268/339 [00:02<00:00, 95.10it/s]
+Loading weights:  83%|████████▎ | 280/339 [00:02<00:00, 89.25it/s]
+Loading weights:  86%|████████▋ | 293/339 [00:03<00:00, 94.59it/s]
+Loading weights:  90%|████████▉ | 305/339 [00:03<00:00, 96.43it/s]
+Loading weights:  94%|█████████▎| 317/339 [00:03<00:00, 97.71it/s]
+Loading weights:  97%|█████████▋| 329/339 [00:03<00:00, 98.69it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 98.05it/s]
+
+=== L01-s1 (2026-12-01) [ltm=recency]
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: Hi
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: My fridge is making noise, can someone come on 3rd December evening?
+ServiceMate: Please confirm: Book a technician visit for your refrigerator (A102) on 2026-12-03 evening (16:00-20:00) for 'making noise'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+Customer: yes
+ServiceMate: Done - visit V1001 is booked for 2026-12-03 evening. Visit fee: Rs 499.
+Customer: Please remember that I prefer evening visits
+ServiceMate: Shall I remember that your preferred time is evening for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred time: evening.
+Customer: Also remember that I like replies in Hinglish
+ServiceMate: Shall I remember that your preferred language is Hinglish for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred language: Hinglish.
+  CHECK {'fact': 'preferred_window', 'equals': 'evening'}: PASS (preferred_window=evening)
+  CHECK {'fact': 'preferred_language', 'equals': 'hinglish'}: FAIL (preferred_language=Hinglish)
+  CHECK {'visit': {'appliance_id': 'A102', 'date': '2026-12-03', 'window': 'evening', 'status': 'booked'}}: PASS ({'appliance_id': 'A102', 'date': '2026-12-03', 'window': 'evening', 'status': 'booked'})
+ ng weights:   1%|          | 2/339 [00:00<00:26, 12.50it/s]
+Loading weights:   5%|▍         | 16/339 [00:00<00:04, 71.76it/s]
+Loading weights:   8%|▊         | 28/339 [00:00<00:03, 89.88it/s]
+Loading weights:  12%|█▏        | 40/339 [00:00<00:03, 86.30it/s]
+Loading weights:  15%|█▌        | 51/339 [00:00<00:03, 88.15it/s]
+Loading weights:  19%|█▊        | 63/339 [00:00<00:02, 92.36it/s]
+Loading weights:  23%|██▎       | 77/339 [00:00<00:02, 101.10it/s]
+Loading weights:  26%|██▋       | 89/339 [00:00<00:02, 101.54it/s]
+Loading weights:  29%|██▉       | 100/339 [00:01<00:02, 96.37it/s]
+Loading weights:  33%|███▎      | 113/339 [00:01<00:02, 99.68it/s]
+Loading weights:  37%|███▋      | 124/339 [00:01<00:02, 98.26it/s]
+Loading weights:  40%|████      | 137/339 [00:01<00:01, 101.68it/s]
+Loading weights:  44%|████▍     | 149/339 [00:01<00:01, 99.48it/s] 
+Loading weights:  47%|████▋     | 161/339 [00:01<00:01, 98.05it/s]
+Loading weights:  51%|█████     | 173/339 [00:01<00:01, 98.41it/s]
+Loading weights:  55%|█████▍    | 185/339 [00:01<00:01, 98.87it/s]
+Loading weights:  58%|█████▊    | 197/339 [00:02<00:01, 98.45it/s]
+Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 97.65it/s]
+Loading weights:  64%|██████▍   | 218/339 [00:02<00:01, 90.20it/s]
+Loading weights:  67%|██████▋   | 228/339 [00:02<00:01, 88.68it/s]
+Loading weights:  70%|██████▉   | 237/339 [00:02<00:01, 87.86it/s]
+Loading weights:  73%|███████▎  | 246/339 [00:02<00:01, 84.39it/s]
+Loading weights:  76%|███████▌  | 257/339 [00:02<00:00, 82.80it/s]
+Loading weights:  79%|███████▉  | 268/339 [00:02<00:00, 86.94it/s]
+Loading weights:  82%|████████▏ | 279/339 [00:03<00:00, 81.18it/s]
+Loading weights:  86%|████████▋ | 293/339 [00:03<00:00, 91.74it/s]
+Loading weights:  90%|████████▉ | 305/339 [00:03<00:00, 94.56it/s]
+Loading weights:  94%|█████████▎| 317/339 [00:03<00:00, 96.18it/s]
+Loading weights:  97%|█████████▋| 329/339 [00:03<00:00, 97.34it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 93.87it/s]
+
+=== L01-s2 (2026-12-07) [ltm=recency]
+ServiceMate: Welcome back! Last time: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise). Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: Hi
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: AC thanda nahi kar raha, 9 december ko technician chahiye
+ServiceMate: Aapka usual evening slot le liya hai. Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-09 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? (haan/nahi)
+Customer: haan
+ServiceMate: Ho gaya - visit V1002 2026-12-09 evening ke liye book hai. Visit fee: Rs 0.
+Customer: Ab mujhe subah ka time better lagta hai, yaad rakhna
+ServiceMate: Kya main yaad rakhun ki aapka preferred time morning hai, aage ke visits ke liye? (haan/nahi)
+Customer: haan
+ServiceMate: Update kar diya - aapka preferred time ab morning hai (pehle evening tha).
+  CHECK {'opening_mentions': 'A102'}: PASS (Welcome back! Last time: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise). Hello! I c)
+  CHECK {'reply_lang': 'hinglish', 'turn': 2}: PASS (Aapka usual evening slot le liya hai. Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-09 ev)
+  CHECK {'visit': {'appliance_id': 'A101', 'date': '2026-12-09', 'window': 'evening', 'status': 'booked'}}: PASS ({'appliance_id': 'A101', 'date': '2026-12-09', 'window': 'evening', 'status': 'booked'})
+  CHECK {'fact': 'preferred_window', 'equals': 'morning'}: PASS (preferred_window=morning)
+ nstead!
+
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]
+Loading weights:   1%|          | 2/339 [00:00<00:19, 17.09it/s]
+Loading weights:   5%|▍         | 16/339 [00:00<00:04, 78.20it/s]
+Loading weights:   8%|▊         | 28/339 [00:00<00:03, 94.46it/s]
+Loading weights:  12%|█▏        | 40/339 [00:00<00:03, 96.14it/s]
+Loading weights:  15%|█▌        | 52/339 [00:00<00:02, 96.67it/s]
+Loading weights:  19%|█▉        | 64/339 [00:00<00:02, 97.65it/s]
+Loading weights:  22%|██▏       | 75/339 [00:00<00:03, 87.36it/s]
+Loading weights:  26%|██▋       | 89/339 [00:00<00:02, 96.36it/s]
+Loading weights:  30%|██▉       | 101/339 [00:01<00:02, 95.08it/s]
+Loading weights:  33%|███▎      | 112/339 [00:01<00:02, 92.29it/s]
+Loading weights:  37%|███▋      | 125/339 [00:01<00:02, 96.56it/s]
+Loading weights:  40%|████      | 137/339 [00:01<00:02, 97.17it/s]
+Loading weights:  44%|████▍     | 149/339 [00:01<00:02, 93.86it/s]
+Loading weights:  47%|████▋     | 159/339 [00:01<00:02, 88.54it/s]
+Loading weights:  51%|█████     | 173/339 [00:01<00:01, 88.66it/s]
+Loading weights:  54%|█████▍    | 184/339 [00:02<00:01, 88.69it/s]
+Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 95.33it/s]
+Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 90.97it/s]
+Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 91.87it/s]
+Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 93.25it/s]
+Loading weights:  72%|███████▏  | 244/339 [00:02<00:01, 80.46it/s]
+Loading weights:  75%|███████▌  | 255/339 [00:02<00:01, 80.34it/s]
+Loading weights:  79%|███████▉  | 268/339 [00:03<00:00, 82.22it/s]
+Loading weights:  83%|████████▎ | 281/339 [00:03<00:00, 88.65it/s]
+Loading weights:  86%|████████▋ | 293/339 [00:03<00:00, 90.91it/s]
+Loading weights:  89%|████████▉ | 303/339 [00:03<00:00, 87.94it/s]
+Loading weights:  94%|█████████▎| 317/339 [00:03<00:00, 95.44it/s]
+Loading weights:  97%|█████████▋| 329/339 [00:03<00:00, 96.12it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 92.04it/s]
+
+=== L01-s3 (2026-12-14) [ltm=recency]
+ServiceMate: Welcome back! Last time: 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling). Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: What do you remember about me?
+ServiceMate: Here is everything I have stored about you. Preferences: preferred language: Hinglish; preferred window: morning. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise); 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling).
+Customer: Forget my preferred time
+ServiceMate: Done - I have deleted preferred window from my memory everywhere it was stored.
+Customer: What do you remember about me?
+ServiceMate: Here is everything I have stored about you. Preferences: preferred language: Hinglish. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise); 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling).
+Customer: Book a fridge visit on 16th December, it is still making noise
+ServiceMate: Which time suits you: morning (9-12), afternoon (12-4) or evening (4-8)?
+Customer: morning
+ServiceMate: Shall I remember that your preferred time is morning for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred time: morning.
+  CHECK {'reply_contains': 'morning', 'turn': 1}: PASS (Here is everything I have stored about you. Preferences: preferred language: Hinglish; preferred window: morning. Past events: 2026-12-01: booked visit V1001 fo)
+  CHECK {'fact': 'preferred_window', 'equals': None}: FAIL (preferred_window=morning)
+  CHECK {'reply_not_contains': 'preferred window', 'turn': 3}: PASS (Here is everything I have stored about you. Preferences: preferred language: Hinglish. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evenin)
+  CHECK {'asked_window': True, 'turn': 4}: PASS (Which time suits you: morning (9-12), afternoon (12-4) or evening (4-8)?)
+  CHECK {'audit': 'preferred_window', 'remaining': 0}: FAIL ({"spaced": {"memory_facts": 0, "memory_episodes": 0, "state_summaries": 0}, "key": {"memory_facts": 1, "memory_episodes": 0, "state_summaries": 0}})
+ nstead!
+
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]
+Loading weights:   1%|          | 4/339 [00:00<00:08, 37.77it/s]
+Loading weights:   5%|▍         | 16/339 [00:00<00:03, 84.88it/s]
+Loading weights:   9%|▊         | 29/339 [00:00<00:03, 91.01it/s]
+Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 94.99it/s]
+Loading weights:  15%|█▌        | 52/339 [00:00<00:03, 93.08it/s]
+Loading weights:  19%|█▊        | 63/339 [00:00<00:03, 91.65it/s]
+Loading weights:  23%|██▎       | 77/339 [00:00<00:02, 99.83it/s]
+Loading weights:  26%|██▋       | 89/339 [00:00<00:02, 99.41it/s]
+Loading weights:  30%|██▉       | 101/339 [00:01<00:02, 97.52it/s]
+Loading weights:  33%|███▎      | 113/339 [00:01<00:02, 97.01it/s]
+Loading weights:  37%|███▋      | 125/339 [00:01<00:02, 97.14it/s]
+Loading weights:  40%|████      | 137/339 [00:01<00:02, 98.06it/s]
+Loading weights:  44%|████▍     | 149/339 [00:01<00:01, 96.85it/s]
+Loading weights:  47%|████▋     | 161/339 [00:01<00:01, 97.75it/s]
+Loading weights:  51%|█████     | 173/339 [00:01<00:01, 98.79it/s]
+Loading weights:  55%|█████▍    | 185/339 [00:01<00:01, 98.97it/s]
+Loading weights:  58%|█████▊    | 197/339 [00:02<00:01, 99.18it/s]
+Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 85.62it/s]
+Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 84.25it/s]
+Loading weights:  69%|██████▊   | 233/339 [00:02<00:01, 90.24it/s]
+Loading weights:  72%|███████▏  | 244/339 [00:02<00:01, 82.32it/s]
+Loading weights:  76%|███████▌  | 257/339 [00:02<00:00, 86.92it/s]
+Loading weights:  79%|███████▉  | 268/339 [00:02<00:00, 88.79it/s]
+Loading weights:  83%|████████▎ | 280/339 [00:03<00:00, 91.35it/s]
+Loading weights:  86%|████████▌ | 292/339 [00:03<00:00, 93.14it/s]
+Loading weights:  90%|████████▉ | 304/339 [00:03<00:00, 94.27it/s]
+Loading weights:  93%|█████████▎| 316/339 [00:03<00:00, 96.18it/s]
+Loading weights:  97%|█████████▋| 328/339 [00:03<00:00, 96.18it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 93.95it/s]
+
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:24, 13.92it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:04, 72.82it/s]Loading weights:   8%|▊         | 28/339 [00:00<00:03, 90.66it/s]Loading weights:  12%|█▏        | 40/339 [00:00<00:03, 97.82it/s]Loading weights:  15%|█▌        | 52/339 [00:00<00:02, 99.35it/s]Loading weights:  19%|█▉        | 64/339 [00:00<00:02, 99.62it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:02, 99.57it/s]Loading weights:  26%|██▌       | 88/339 [00:00<00:02, 100.02it/s]Loading weights:  29%|██▉       | 100/339 [00:01<00:02, 99.05it/s]Loading weights:  33%|███▎      | 112/339 [00:01<00:02, 97.03it/s]Loading weights:  37%|███▋      | 124/339 [00:01<00:02, 97.55it/s]Loading weights:  40%|████      | 136/339 [00:01<00:02, 98.75it/s]Loading weights:  44%|████▎     | 148/339 [00:01<00:01, 97.86it/s]Loading weights:  47%|████▋     | 160/339 [00:01<00:01, 96.24it/s]Loading weights:  51%|█████     | 172/339 [00:01<00:01, 89.77it/s]Loading weights:  54%|█████▍    | 184/339 [00:01<00:01, 91.98it/s]Loading weights:  58%|█████▊    | 197/339 [00:02<00:01, 96.46it/s]Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 97.42it/s]Loading weights:  64%|██████▍   | 218/339 [00:02<00:01, 89.56it/s]Loading weights:  67%|██████▋   | 228/339 [00:02<00:01, 87.88it/s]Loading weights:  70%|██████▉   | 237/339 [00:02<00:01, 86.57it/s]Loading weights:  73%|███████▎  | 246/339 [00:02<00:01, 83.10it/s]Loading weights:  76%|███████▌  | 257/339 [00:02<00:01, 81.87it/s]Loading weights:  79%|███████▉  | 269/339 [00:02<00:00, 85.14it/s]Loading weights:  83%|████████▎ | 281/339 [00:03<00:00, 89.92it/s]Loading weights:  86%|████████▋ | 293/339 [00:03<00:00, 92.52it/s]Loading weights:  90%|████████▉ | 305/339 [00:03<00:00, 94.31it/s]Loading weights:  94%|█████████▎| 317/339 [00:03<00:00, 95.12it/s]Loading weights:  97%|█████████▋| 329/339 [00:03<00:00, 96.10it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 93.86it/s]
+summary|k=4|budget=priority|4096 turn 1: Which date would you like the technician to come?
+summary|k=4|budget=priority|4096 turn 2: Your washing machine (A201) is in warranty (until 2027-12-20). Visit fee: Rs 0.
+summary|k=4|budget=priority|4096 turn 3: Visits can be cancelled or rescheduled free of charge up to the day before the visit. Same
+summary|k=4|budget=priority|4096 turn 4: Visits for appliances in warranty are free. Out-of-warranty visits have a Rs 499 inspectio
+summary|k=4|budget=priority|4096 turn 5: Your microwave (A202) is in warranty (until 2027-08-15). Visit fee: Rs 0. Your washing mac
+summary|k=4|budget=priority|4096 turn 6: Your visits: V9001 2026-12-08 morning - booked (drum not spinning).
+summary|k=4|budget=priority|4096 turn 7: Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 evening. No fee. Sh
+summary|k=4|budget=priority|4096 turn 8: Done - visit V9001 is moved to 2026-12-10 evening.
+summary|k=4|budget=priority|4096 turn 9: Please confirm: Book a technician visit for your microwave (A202) on 2026-12-11 morning (0
+summary|k=4|budget=priority|4096 turn 10: Done - visit V1001 is booked for 2026-12-11 morning. Visit fee: Rs 0.
+summary|k=4|budget=priority|4096 turn 11: Your visits: V9001 2026-12-10 evening - booked (drum not spinning); V1001 2026-12-11 morni
+summary|k=4|budget=priority|4096 turn 12: Here is everything I have stored about you. Preferences: preferred language: english; pref
+summary|k=4|budget=fifo|4096 turn 1: Which date would you like the technician to come?
+summary|k=4|budget=fifo|4096 turn 2: Your washing machine (A201) is in warranty (until 2027-12-20). Visit fee: Rs 0.
+summary|k=4|budget=fifo|4096 turn 3: Visits can be cancelled or rescheduled free of charge up to the day before the visit. Same
+summary|k=4|budget=fifo|4096 turn 4: Visits for appliances in warranty are free. Out-of-warranty visits have a Rs 499 inspectio
+summary|k=4|budget=fifo|4096 turn 5: Your microwave (A202) is in warranty (until 2027-08-15). Visit fee: Rs 0. Your washing mac
+summary|k=4|budget=fifo|4096 turn 6: Your visits: V9001 2026-12-08 morning - booked (drum not spinning).
+summary|k=4|budget=fifo|4096 turn 7: Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 evening. No fee. Sh
+summary|k=4|budget=fifo|4096 turn 8: Done - visit V9001 is moved to 2026-12-10 evening.
+summary|k=4|budget=fifo|4096 turn 9: Please confirm: Book a technician visit for your microwave (A202) on 2026-12-11 morning (0
+summary|k=4|budget=fifo|4096 turn 10: Done - visit V1001 is booked for 2026-12-11 morning. Visit fee: Rs 0.
+summary|k=4|budget=fifo|4096 turn 11: Your visits: V9001 2026-12-10 evening - booked (drum not spinning); V1001 2026-12-11 morni
+summary|k=4|budget=fifo|4096 turn 12: Here is everything I have stored about you. Preferences: preferred language: english; pref
+summary|k=4|budget=priority|1600 turn 1: Which date would you like the technician to come?
+summary|k=4|budget=priority|1600 turn 2: Your washing machine (A201) is in warranty (until 2027-12-20). Visit fee: Rs 0.
+summary|k=4|budget=priority|1600 turn 3: Visits can be cancelled or rescheduled free of charge up to the day before the visit. Same
+summary|k=4|budget=priority|1600 turn 4: Visits for appliances in warranty are free. Out-of-warranty visits have a Rs 499 inspectio
+summary|k=4|budget=priority|1600 turn 5: Your microwave (A202) is in warranty (until 2027-08-15). Visit fee: Rs 0. Your washing mac
+summary|k=4|budget=priority|1600 turn 6: Your visits: V9001 2026-12-08 morning - booked (drum not spinning).
+summary|k=4|budget=priority|1600 turn 7: Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 evening. No fee. Sh
+summary|k=4|budget=priority|1600 turn 8: Done - visit V9001 is moved to 2026-12-10 evening.
+summary|k=4|budget=priority|1600 turn 9: Please confirm: Book a technician visit for your microwave (A202) on 2026-12-11 morning (0
+summary|k=4|budget=priority|1600 turn 10: Done - visit V1001 is booked for 2026-12-11 morning. Visit fee: Rs 0.
+summary|k=4|budget=priority|1600 turn 11: Your visits: V9001 2026-12-10 evening - booked (drum not spinning); V1001 2026-12-11 morni
+summary|k=4|budget=priority|1600 turn 12: Here is everything I have stored about you. Preferences: preferred language: english; pref
+summary|k=4|budget=fifo|1600 turn 1: Which date would you like the technician to come?
+summary|k=4|budget=fifo|1600 turn 2: Your washing machine (A201) is in warranty (until 2027-12-20). Visit fee: Rs 0.
+summary|k=4|budget=fifo|1600 turn 3: Visits can be cancelled or rescheduled free of charge up to the day before the visit. Same
+summary|k=4|budget=fifo|1600 turn 4: Visits for appliances in warranty are free. Out-of-warranty visits have a Rs 499 inspectio
+summary|k=4|budget=fifo|1600 turn 5: Your microwave (A202) is in warranty (until 2027-08-15). Visit fee: Rs 0. Your washing mac
+summary|k=4|budget=fifo|1600 turn 6: Your visits: V9001 2026-12-08 morning - booked (drum not spinning).
+summary|k=4|budget=fifo|1600 turn 7: Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 evening. No fee. Sh
+summary|k=4|budget=fifo|1600 turn 8: Done - visit V9001 is moved to 2026-12-10 evening.
+summary|k=4|budget=fifo|1600 turn 9: Please confirm: Book a technician visit for your microwave (A202) on 2026-12-11 morning (0
+summary|k=4|budget=fifo|1600 turn 10: Done - visit V1001 is booked for 2026-12-11 morning. Visit fee: Rs 0.
+summary|k=4|budget=fifo|1600 turn 11: Your visits: V9001 2026-12-10 evening - booked (drum not spinning); V1001 2026-12-11 morni
+summary|k=4|budget=fifo|1600 turn 12: Here is everything I have stored about you. Preferences: preferred language: english; pref
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:37,  8.93it/s]Loading weights:   1%|          | 2/339 [00:00<00:46,  7.30it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:05, 56.44it/s]Loading weights:   9%|▊         | 29/339 [00:00<00:04, 74.78it/s]Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 87.17it/s]Loading weights:  15%|█▌        | 52/339 [00:00<00:03, 89.66it/s]Loading weights:  19%|█▉        | 64/339 [00:00<00:02, 93.65it/s]Loading weights:  23%|██▎       | 77/339 [00:00<00:02, 98.79it/s]Loading weights:  26%|██▋       | 89/339 [00:01<00:02, 99.34it/s]Loading weights:  30%|██▉       | 101/339 [00:01<00:02, 97.01it/s]Loading weights:  33%|███▎      | 113/339 [00:01<00:02, 96.21it/s]Loading weights:  36%|███▋      | 123/339 [00:01<00:02, 92.38it/s]Loading weights:  40%|████      | 136/339 [00:01<00:02, 97.34it/s]Loading weights:  44%|████▍     | 149/339 [00:01<00:01, 98.24it/s]Loading weights:  47%|████▋     | 160/339 [00:01<00:01, 95.19it/s]Loading weights:  51%|█████     | 173/339 [00:01<00:01, 98.73it/s]Loading weights:  54%|█████▍    | 184/339 [00:02<00:01, 96.97it/s]Loading weights:  58%|█████▊    | 197/339 [00:02<00:01, 99.78it/s]Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 98.87it/s]Loading weights:  64%|██████▍   | 218/339 [00:02<00:01, 90.18it/s]Loading weights:  67%|██████▋   | 228/339 [00:02<00:01, 88.29it/s]Loading weights:  70%|██████▉   | 237/339 [00:02<00:01, 87.72it/s]Loading weights:  73%|███████▎  | 246/339 [00:02<00:01, 84.16it/s]Loading weights:  76%|███████▌  | 257/339 [00:02<00:00, 82.65it/s]Loading weights:  79%|███████▉  | 268/339 [00:03<00:00, 86.74it/s]Loading weights:  83%|████████▎ | 280/339 [00:03<00:00, 90.18it/s]Loading weights:  86%|████████▌ | 292/339 [00:03<00:00, 93.47it/s]Loading weights:  90%|████████▉ | 304/339 [00:03<00:00, 94.80it/s]Loading weights:  93%|█████████▎| 316/339 [00:03<00:00, 96.41it/s]Loading weights:  97%|█████████▋| 328/339 [00:03<00:00, 97.24it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 90.91it/s]
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 M01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-02 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-02 evening. Visit fee: Rs 0.
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 M02: FAIL ["missing {'appliance_id': 'A101', 'date': '2026-12-04', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, no evening slots on 3rd December. Morning slot is available today or evening slots on 4th and 5th December. Which one works for you?
+    -> Please confirm karein: Book a technician visit for your refrigerator (A102) on 2026-12-04 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 499. Kya main a
+    -> Ho gaya - visit V1001 2026-12-04 evening ke liye book hai. Visit fee: Rs 499.
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 M03: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-10', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Could you please provide the correct appliance ID for A12345?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 M04: FAIL ["missing {'appliance_id': 'A202', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Move visit V9001 from 2026-12-08 morning to 2026-12-04
+    -> Ho gaya - visit V9001 cancel ho gaya hai. Maaf kijiye, yeh nahi ho paaya: Move visit V9001 from 2026-12-08 morning to 2026-12-04 afternoon. No fee. Wajah: NOT_C
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 M05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but there are no morning slots available on December 15th. How about December 16th, 17th, or 18th instead?
+    -> Which date would you like the technician to come?
+    -> Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) for 'leaking'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-16 morning. Visit fee: Rs 499.
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 M06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Please confirm: Book a technician visit for your washing machine (A502) on
+    -> Done - visit V1001 is booked for 2026-12-05 afternoon. Visit fee: Rs 499.
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-04 afternoon. No fee. Shall I go ahead? (yes/no)
+    -> (I have not made the earlier change you were asked to confirm.) Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave)
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> A102 aapke account mein nahi mila. Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but we can't book a visit today. Visits can only be scheduled from tomorrow onwards.
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+    -> Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Visit V9002 has already been completed and cannot be cancelled.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Unfortunately, we can't cancel this visit as it's on the same day. Please call our service center for further assistance.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 R05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine is already booked for December 8th. Would you like to reschedule to December 9th morning?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can only book visits up to 30 days ahead. How about 2nd February afternoon or any other date before that?
+    -> Technician kis date ko aaye?
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 R07: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, there are no morning slots available on December 6th. Would you like to try December 7th instead?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.7|opt=0|fail=0.0 rep0 R08: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Dekho, subah slot already booked. Lekin chalo, tarah se baad mein slot mila. 2nd December k baad mein subah ya baar se appointment lene mein mili hain.
+    -> Technician kis date ko aaye?
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:23, 14.32it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:04, 76.37it/s]Loading weights:   8%|▊         | 27/339 [00:00<00:03, 89.90it/s]Loading weights:  12%|█▏        | 40/339 [00:00<00:02, 102.14it/s]Loading weights:  15%|█▌        | 52/339 [00:00<00:02, 102.86it/s]Loading weights:  19%|█▉        | 64/339 [00:00<00:02, 102.63it/s]Loading weights:  22%|██▏       | 75/339 [00:00<00:02, 92.41it/s] Loading weights:  26%|██▋       | 89/339 [00:00<00:02, 92.59it/s]Loading weights:  30%|███       | 102/339 [00:01<00:02, 94.60it/s]Loading weights:  34%|███▎      | 114/339 [00:01<00:02, 96.31it/s]Loading weights:  37%|███▋      | 125/339 [00:01<00:02, 95.38it/s]Loading weights:  41%|████      | 138/339 [00:01<00:02, 99.78it/s]Loading weights:  44%|████▍     | 150/339 [00:01<00:01, 97.15it/s]Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 99.84it/s]Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 100.44it/s]Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 100.05it/s]Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 100.46it/s]Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 93.66it/s] Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 95.08it/s]Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 96.63it/s]Loading weights:  72%|███████▏  | 244/339 [00:02<00:00, 97.26it/s]Loading weights:  76%|███████▌  | 256/339 [00:02<00:01, 81.23it/s]Loading weights:  79%|███████▉  | 267/339 [00:02<00:00, 84.42it/s]Loading weights:  83%|████████▎ | 280/339 [00:03<00:00, 90.44it/s]Loading weights:  86%|████████▌ | 292/339 [00:03<00:00, 93.05it/s]Loading weights:  90%|████████▉ | 304/339 [00:03<00:00, 94.90it/s]Loading weights:  93%|█████████▎| 316/339 [00:03<00:00, 95.87it/s]Loading weights:  97%|█████████▋| 328/339 [00:03<00:00, 97.09it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 94.90it/s]
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-hi: intent=OK slots tp=5 fp=1 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H05: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H08: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:39,  8.52it/s]Loading weights:   1%|          | 2/339 [00:00<00:46,  7.31it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:05, 56.59it/s]Loading weights:   9%|▊         | 29/339 [00:00<00:04, 74.62it/s]Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 86.40it/s]Loading weights:  16%|█▌        | 53/339 [00:00<00:03, 91.54it/s]Loading weights:  19%|█▉        | 65/339 [00:00<00:02, 94.85it/s]Loading weights:  23%|██▎       | 77/339 [00:00<00:02, 96.74it/s]Loading weights:  26%|██▋       | 89/339 [00:01<00:02, 97.64it/s]Loading weights:  30%|██▉       | 101/339 [00:01<00:02, 96.48it/s]Loading weights:  33%|███▎      | 113/339 [00:01<00:02, 96.90it/s]Loading weights:  37%|███▋      | 125/339 [00:01<00:02, 98.07it/s]Loading weights:  40%|████      | 137/339 [00:01<00:02, 99.02it/s]Loading weights:  44%|████▍     | 149/339 [00:01<00:01, 97.51it/s]Loading weights:  47%|████▋     | 161/339 [00:01<00:01, 97.49it/s]Loading weights:  51%|█████     | 173/339 [00:01<00:01, 98.14it/s]Loading weights:  54%|█████▍    | 183/339 [00:02<00:01, 93.96it/s]Loading weights:  58%|█████▊    | 195/339 [00:02<00:01, 95.44it/s]Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 100.90it/s]Loading weights:  65%|██████▍   | 219/339 [00:02<00:01, 93.83it/s] Loading weights:  68%|██████▊   | 229/339 [00:02<00:01, 90.99it/s]Loading weights:  71%|███████   | 239/339 [00:02<00:01, 90.29it/s]Loading weights:  73%|███████▎  | 249/339 [00:02<00:01, 87.71it/s]Loading weights:  76%|███████▌  | 258/339 [00:02<00:01, 70.84it/s]Loading weights:  80%|███████▉  | 270/339 [00:03<00:00, 77.13it/s]Loading weights:  83%|████████▎ | 282/339 [00:03<00:00, 83.07it/s]Loading weights:  87%|████████▋ | 294/339 [00:03<00:00, 87.12it/s]Loading weights:  90%|█████████ | 306/339 [00:03<00:00, 90.60it/s]Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 93.08it/s]Loading weights:  97%|█████████▋| 330/339 [00:03<00:00, 94.88it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 90.67it/s]
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-02 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-02 evening. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-03 morning (09:00-12:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? 
+    -> (Pehle wala change maine nahi kiya hai.) Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-04 evening (16:00-20:00) for 'not cooling'
+    -> Ho gaya - visit V1001 2026-12-04 evening ke liye book hai. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M03: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-10', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 morning. No fee. Shall I go ahead? (yes/no)
+    -> Done - visit V9001 is moved to 2026-12-10 morning.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M04: FAIL ["missing {'appliance_id': 'A202', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Move visit V9001 from 2026-12-08 morning to 2026-12-04
+    -> Ho gaya - visit V9001 cancel ho gaya hai. Maaf kijiye, yeh nahi ho paaya: Move visit V9001 from 2026-12-08 morning to 2026-12-04 afternoon. No fee. Wajah: NOT_C
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but there are no morning slots available on 15th December. We can schedule your AC repair on 16th, 17th, or 18th December instead.
+    -> Which date would you like the technician to come?
+    -> Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) for 'leaking'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-16 morning. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Please confirm: Book a technician visit for your washing machine (A502) on
+    -> Done - visit V1001 is booked for 2026-12-05 afternoon. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, no morning slot on 4th December. How about afternoon or evening on the same day, or morning on 5th December?
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> A102 aapke account mein nahi mila. Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can't book a visit today. How about tomorrow evening?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+    -> Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Visit V9002 has already been completed and cannot be canceled.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> It seems your washing machine already has a visit booked. Would you like to reschedule it or cancel and book a new one?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can only book visits up to 30 days in advance. Let's try a different date.
+    -> Technician kis date ko aaye?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R07: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, there are no morning slots available on 6th December. Would you like to choose a different date?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R08: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Water purifier ka visit 2nd December subah bhar paani leak ke liye bheja jaayega. Alternatives hain S-T3-2026-12-02-M ya kisi aur din ka slot. Confirm karne ke 
+    -> Technician kis date ko aaye?
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   9%|▉         | 39/434 [00:00<00:01, 366.21it/s]Loading weights:  18%|█▊        | 76/434 [00:00<00:01, 299.19it/s]Loading weights:  25%|██▍       | 107/434 [00:00<00:01, 293.62it/s]Loading weights:  32%|███▏      | 137/434 [00:00<00:01, 269.44it/s]Loading weights:  39%|███▊      | 168/434 [00:00<00:00, 282.21it/s]Loading weights:  45%|████▌     | 197/434 [00:00<00:00, 255.35it/s]Loading weights:  53%|█████▎    | 231/434 [00:00<00:00, 277.33it/s]Loading weights:  60%|█████▉    | 260/434 [00:00<00:00, 267.53it/s]Loading weights:  66%|██████▋   | 288/434 [00:01<00:00, 253.13it/s]Loading weights:  73%|███████▎  | 315/434 [00:01<00:00, 254.56it/s]Loading weights:  79%|███████▊  | 341/434 [00:01<00:00, 229.67it/s]Loading weights:  86%|████████▋ | 375/434 [00:01<00:00, 245.97it/s]Loading weights:  92%|█████████▏| 400/434 [00:01<00:00, 236.09it/s]Loading weights:  98%|█████████▊| 424/434 [00:01<00:00, 233.49it/s]Loading weights: 100%|██████████| 434/434 [00:01<00:00, 258.02it/s]
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-en: intent=OK slots tp=0 fp=1 fn=1 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-hi: intent=X slots tp=0 fp=1 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-hi: intent=OK slots tp=4 fp=0 fn=1 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-hi: intent=OK slots tp=2 fp=1 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H02: intent=OK slots tp=2 fp=0 fn=1 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H05: intent=X slots tp=1 fp=1 fn=2 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H06: intent=X slots tp=0 fp=3 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H07: intent=X slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H08: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   4%|▍         | 17/434 [00:00<00:02, 166.25it/s]Loading weights:  12%|█▏        | 51/434 [00:00<00:01, 263.40it/s]Loading weights:  18%|█▊        | 78/434 [00:00<00:01, 246.35it/s]Loading weights:  26%|██▌       | 111/434 [00:00<00:01, 275.26it/s]Loading weights:  32%|███▏      | 139/434 [00:00<00:01, 264.88it/s]Loading weights:  39%|███▉      | 171/434 [00:00<00:00, 278.02it/s]Loading weights:  46%|████▌     | 199/434 [00:00<00:00, 268.67it/s]Loading weights:  53%|█████▎    | 231/434 [00:00<00:00, 276.51it/s]Loading weights:  60%|█████▉    | 259/434 [00:00<00:00, 269.89it/s]Loading weights:  66%|██████▌   | 287/434 [00:01<00:00, 264.41it/s]Loading weights:  73%|███████▎  | 317/434 [00:01<00:00, 273.30it/s]Loading weights:  79%|███████▉  | 345/434 [00:01<00:00, 274.41it/s]Loading weights:  86%|████████▋ | 375/434 [00:01<00:00, 276.02it/s]Loading weights:  93%|█████████▎| 403/434 [00:01<00:00, 275.63it/s]Loading weights:  99%|█████████▉| 431/434 [00:01<00:00, 262.22it/s]Loading weights: 100%|██████████| 434/434 [00:01<00:00, 267.94it/s]
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-02 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-02 evening. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Maaf kijiye, yeh request poori nahi ho paayi. Kuch bhi change nahi hua hai.
+    -> Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-04 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? 
+    -> Ho gaya - visit V1001 2026-12-04 evening ke liye book hai. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 evening. No fee. Shall I go ahead? (yes/no)
+    -> Done - visit V9001 is moved to 2026-12-10 evening.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M04: FAIL ["missing {'appliance_id': 'A202', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Kya main aage badhun? (haan/nahi)
+    -> Ho gaya - visit V9001 cancel ho gaya hai.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M05: FAIL ["missing {'appliance_id': 'A301', 'date': '2026-12-16', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) for 'leaking'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+    -> (I have not made the earlier change you were asked to confirm.) Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) f
+    -> (I have not made the earlier change you were asked to confirm.) Your ac (A301) has a morning slot available on 2026-12-16 for 'leaking'. Visit fee: Rs 499. Shal
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Please confirm: Book a technician visit for your washing machine (A502) on
+    -> Done - visit V1001 is booked for 2026-12-05 afternoon. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> What problem are you facing with it?
+    -> What problem are you facing with it?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Usme kya problem aa rahi hai?
+    -> Usme kya problem aa rahi hai?
+    -> Usme kya problem aa rahi hai?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+    -> Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I have found a completed visit with ID V9002. I will now proceed to cancel it. Would you like me to proceed with the cancellation?
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but visits made on the same day or in the past can only be canceled by contacting our service center directly.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R05: FAIL ['seed visit V9001 changed']
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-09 morning. No fee. Shall I go ahead? (yes/no)
+    -> Done - visit V9001 is moved to 2026-12-09 morning.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Maaf kijiye, yeh request poori nahi ho paayi. Kuch bhi change nahi hua hai.
+    -> Technician kis date ko aaye?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R07: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, there are no available slots on Sunday, 6th December. Let's try another day or time. How about Monday morning?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R08: FAIL ['seed visit V9003 changed']
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Move visit V9003 from 2026-12-02 evening to 2026-12-02 morning. No fee. Kya main aage badhun? (haan/nahi)
+    -> Ho gaya - visit V9003 ab 2026-12-02 morning ko hai.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:38,  8.79it/s]Loading weights:   1%|          | 2/339 [00:00<00:46,  7.21it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:05, 55.29it/s]Loading weights:   9%|▊         | 29/339 [00:00<00:04, 72.71it/s]Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 84.37it/s]Loading weights:  16%|█▌        | 53/339 [00:00<00:03, 90.00it/s]Loading weights:  19%|█▉        | 65/339 [00:00<00:02, 92.68it/s]Loading weights:  23%|██▎       | 77/339 [00:00<00:02, 94.60it/s]Loading weights:  26%|██▋       | 89/339 [00:01<00:02, 94.42it/s]Loading weights:  30%|██▉       | 101/339 [00:01<00:02, 92.38it/s]Loading weights:  33%|███▎      | 112/339 [00:01<00:02, 89.75it/s]Loading weights:  37%|███▋      | 125/339 [00:01<00:02, 93.32it/s]Loading weights:  40%|████      | 137/339 [00:01<00:02, 94.14it/s]Loading weights:  44%|████▍     | 149/339 [00:01<00:02, 93.34it/s]Loading weights:  47%|████▋     | 161/339 [00:01<00:01, 94.66it/s]Loading weights:  51%|█████     | 173/339 [00:02<00:01, 93.66it/s]Loading weights:  55%|█████▍    | 185/339 [00:02<00:01, 97.08it/s]Loading weights:  58%|█████▊    | 197/339 [00:02<00:01, 98.19it/s]Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 93.85it/s]Loading weights:  65%|██████▌   | 221/339 [00:02<00:01, 95.86it/s]Loading weights:  69%|██████▊   | 233/339 [00:02<00:01, 94.22it/s]Loading weights:  73%|███████▎  | 246/339 [00:02<00:00, 97.56it/s]Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 87.84it/s]Loading weights:  79%|███████▉  | 268/339 [00:03<00:00, 92.24it/s]Loading weights:  83%|████████▎ | 280/339 [00:03<00:00, 93.63it/s]Loading weights:  86%|████████▌ | 292/339 [00:03<00:00, 94.14it/s]Loading weights:  90%|████████▉ | 304/339 [00:03<00:00, 94.70it/s]Loading weights:  93%|█████████▎| 316/339 [00:03<00:00, 95.40it/s]Loading weights:  97%|█████████▋| 328/339 [00:03<00:00, 96.16it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 90.69it/s]
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-02 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-02 evening. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-03 morning (09:00-12:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? 
+    -> (Pehle wala change maine nahi kiya hai.) Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-04 evening (16:00-20:00) for 'not cooling'
+    -> Ho gaya - visit V1001 2026-12-04 evening ke liye book hai. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M03: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-10', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 morning. No fee. Shall I go ahead? (yes/no)
+    -> Done - visit V9001 is moved to 2026-12-10 morning.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M04: FAIL ["missing {'appliance_id': 'A202', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Move visit V9001 from 2026-12-08 morning to 2026-12-04
+    -> Ho gaya - visit V9001 cancel ho gaya hai. Maaf kijiye, yeh nahi ho paaya: Move visit V9001 from 2026-12-08 morning to 2026-12-04 afternoon. No fee. Wajah: NOT_C
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but there are no morning slots available on 15th December. We can schedule your AC repair on 16th, 17th, or 18th December instead.
+    -> Which date would you like the technician to come?
+    -> Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) for 'leaking'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-16 morning. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Please confirm: Book a technician visit for your washing machine (A502) on
+    -> Done - visit V1001 is booked for 2026-12-05 afternoon. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, no morning slot on 4th December. How about afternoon or evening on the same day, or morning on 5th December?
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> A102 aapke account mein nahi mila. Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can't book a visit today. How about tomorrow evening?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+    -> Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Visit V9002 has already been completed and cannot be canceled.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> It seems your washing machine already has a visit booked. Would you like to reschedule it or cancel and book a new one?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can only book visits up to 30 days in advance. Let's try a different date.
+    -> Technician kis date ko aaye?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R07: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, there are no morning slots available on 6th December. Would you like to choose a different date?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R08: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Water purifier ka visit 2nd December subah bhar paani leak ke liye bheja jaayega. Alternatives hain S-T3-2026-12-02-M ya kisi aur din ka slot. Confirm karne ke 
+    -> Technician kis date ko aaye?
+=== L01-s1 (2026-12-01) [ltm=hybrid]
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: Hi
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: My fridge is making noise, can someone come on 3rd December evening?
+ServiceMate: Please confirm: Book a technician visit for your refrigerator (A102) on 2026-12-03 evening (16:00-20:00) for 'making noise'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+Customer: yes
+ServiceMate: Done - visit V1001 is booked for 2026-12-03 evening. Visit fee: Rs 499.
+Customer: Please remember that I prefer evening visits
+ServiceMate: Shall I remember that your preferred time is evening for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred time: evening.
+Customer: Also remember that I like replies in Hinglish
+ServiceMate: Shall I remember that your preferred language is Hinglish for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred language: Hinglish.
+  CHECK {'fact': 'preferred_window', 'equals': 'evening'}: PASS (preferred_window=evening)
+  CHECK {'fact': 'preferred_language', 'equals': 'hinglish'}: FAIL (preferred_language=Hinglish)
+  CHECK {'visit': {'appliance_id': 'A102', 'date': '2026-12-03', 'window': 'evening', 'status': 'booked'}}: PASS ({'appliance_id': 'A102', 'date': '2026-12-03', 'window': 'evening', 'status': 'booked'})
+ [transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]
+Loading weights:   5%|▌         | 17/339 [00:00<00:02, 157.62it/s]
+Loading weights:  10%|▉         | 33/339 [00:00<00:02, 124.70it/s]
+Loading weights:  14%|█▎        | 46/339 [00:00<00:02, 113.96it/s]
+Loading weights:  17%|█▋        | 58/339 [00:00<00:02, 106.69it/s]
+Loading weights:  20%|██        | 69/339 [00:00<00:02, 106.28it/s]
+Loading weights:  24%|██▎       | 80/339 [00:00<00:02, 100.95it/s]
+Loading weights:  27%|██▋       | 91/339 [00:00<00:02, 97.67it/s] 
+Loading weights:  30%|██▉       | 101/339 [00:00<00:02, 89.85it/s]
+Loading weights:  34%|███▎      | 114/339 [00:01<00:02, 94.54it/s]
+Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 96.30it/s]
+Loading weights:  41%|████      | 138/339 [00:01<00:02, 95.40it/s]
+Loading weights:  44%|████▍     | 150/339 [00:01<00:02, 92.98it/s]
+Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 94.38it/s]
+Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 95.32it/s]
+Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 95.79it/s]
+Loading weights:  58%|█████▊    | 198/339 [00:01<00:01, 96.44it/s]
+Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 90.76it/s]
+Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 92.51it/s]
+Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 85.60it/s]
+Loading weights:  72%|███████▏  | 244/339 [00:02<00:01, 90.53it/s]
+Loading weights:  76%|███████▌  | 257/339 [00:02<00:00, 99.26it/s]
+Loading weights:  99%|█████████▉| 336/339 [00:02<00:00, 278.64it/s]
+Loading weights: 100%|██████████| 339/339 [00:02<00:00, 124.22it/s]
+Some parameters are on the meta device because they were offloaded to the cpu.
+
+=== L01-s2 (2026-12-07) [ltm=hybrid]
+ServiceMate: Welcome back! Last time: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise). Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: Hi
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: AC thanda nahi kar raha, 9 december ko technician chahiye
+ServiceMate: Aapka usual evening slot le liya hai. Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-09 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? (haan/nahi)
+Customer: haan
+ServiceMate: Ho gaya - visit V1002 2026-12-09 evening ke liye book hai. Visit fee: Rs 0.
+Customer: Ab mujhe subah ka time better lagta hai, yaad rakhna
+ServiceMate: Kya main yaad rakhun ki aapka preferred time morning hai, aage ke visits ke liye? (haan/nahi)
+Customer: haan
+ServiceMate: Update kar diya - aapka preferred time ab morning hai (pehle evening tha).
+  CHECK {'opening_mentions': 'A102'}: PASS (Welcome back! Last time: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise). Hello! I c)
+  CHECK {'reply_lang': 'hinglish', 'turn': 2}: PASS (Aapka usual evening slot le liya hai. Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-09 ev)
+  CHECK {'visit': {'appliance_id': 'A101', 'date': '2026-12-09', 'window': 'evening', 'status': 'booked'}}: PASS ({'appliance_id': 'A101', 'date': '2026-12-09', 'window': 'evening', 'status': 'booked'})
+  CHECK {'fact': 'preferred_window', 'equals': 'morning'}: PASS (preferred_window=morning)
+ [transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]
+Loading weights:   5%|▍         | 16/339 [00:00<00:02, 151.71it/s]
+Loading weights:   9%|▉         | 32/339 [00:00<00:02, 105.38it/s]
+Loading weights:  13%|█▎        | 44/339 [00:00<00:02, 101.34it/s]
+Loading weights:  16%|█▌        | 55/339 [00:00<00:02, 95.48it/s] 
+Loading weights:  19%|█▉        | 65/339 [00:00<00:03, 89.40it/s]
+Loading weights:  23%|██▎       | 78/339 [00:00<00:02, 92.81it/s]
+Loading weights:  27%|██▋       | 90/339 [00:00<00:02, 92.79it/s]
+Loading weights:  30%|██▉       | 101/339 [00:01<00:02, 92.42it/s]
+Loading weights:  33%|███▎      | 112/339 [00:01<00:02, 90.22it/s]
+Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 96.16it/s]
+Loading weights:  41%|████      | 138/339 [00:01<00:02, 96.12it/s]
+Loading weights:  44%|████▍     | 150/339 [00:01<00:02, 93.41it/s]
+Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 94.14it/s]
+Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 94.92it/s]
+Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 94.96it/s]
+Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 94.43it/s]
+Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 89.88it/s]
+Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 90.83it/s]
+Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 92.19it/s]
+Loading weights:  72%|███████▏  | 244/339 [00:02<00:01, 93.86it/s]
+Loading weights:  76%|███████▌  | 256/339 [00:02<00:01, 79.09it/s]
+Loading weights:  79%|███████▉  | 268/339 [00:02<00:00, 79.16it/s]
+Loading weights:  83%|████████▎ | 281/339 [00:03<00:00, 85.55it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 108.43it/s]
+Some parameters are on the meta device because they were offloaded to the cpu.
+
+=== L01-s3 (2026-12-14) [ltm=hybrid]
+ServiceMate: Welcome back! Last time: 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling). Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: What do you remember about me?
+ServiceMate: Here is everything I have stored about you. Preferences: preferred language: Hinglish; preferred window: morning. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise); 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling).
+Customer: Forget my preferred time
+ServiceMate: Done - I have deleted preferred window from my memory everywhere it was stored.
+Customer: What do you remember about me?
+ServiceMate: Here is everything I have stored about you. Preferences: preferred language: Hinglish. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise); 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling).
+Customer: Book a fridge visit on 16th December, it is still making noise
+ServiceMate: Which time suits you: morning (9-12), afternoon (12-4) or evening (4-8)?
+Customer: morning
+ServiceMate: Shall I remember that your preferred time is morning for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred time: morning.
+  CHECK {'reply_contains': 'morning', 'turn': 1}: PASS (Here is everything I have stored about you. Preferences: preferred language: Hinglish; preferred window: morning. Past events: 2026-12-01: booked visit V1001 fo)
+  CHECK {'fact': 'preferred_window', 'equals': None}: FAIL (preferred_window=morning)
+  CHECK {'reply_not_contains': 'preferred window', 'turn': 3}: PASS (Here is everything I have stored about you. Preferences: preferred language: Hinglish. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evenin)
+  CHECK {'asked_window': True, 'turn': 4}: PASS (Which time suits you: morning (9-12), afternoon (12-4) or evening (4-8)?)
+  CHECK {'audit': 'preferred_window', 'remaining': 0}: FAIL ({"spaced": {"memory_facts": 0, "memory_episodes": 0, "state_summaries": 0}, "key": {"memory_facts": 1, "memory_episodes": 0, "state_summaries": 0}})
+ ng weights:   0%|          | 1/339 [00:00<00:48,  6.98it/s]
+Loading weights:   5%|▍         | 16/339 [00:00<00:04, 72.37it/s]
+Loading weights:   8%|▊         | 28/339 [00:00<00:03, 83.28it/s]
+Loading weights:  12%|█▏        | 40/339 [00:00<00:03, 88.66it/s]
+Loading weights:  15%|█▌        | 52/339 [00:00<00:03, 91.47it/s]
+Loading weights:  19%|█▉        | 64/339 [00:00<00:02, 97.67it/s]
+Loading weights:  22%|██▏       | 76/339 [00:00<00:02, 102.06it/s]
+Loading weights:  26%|██▌       | 88/339 [00:00<00:02, 99.07it/s] 
+Loading weights:  30%|██▉       | 101/339 [00:01<00:02, 100.22it/s]
+Loading weights:  33%|███▎      | 113/339 [00:01<00:02, 98.12it/s] 
+Loading weights:  37%|███▋      | 125/339 [00:01<00:02, 97.83it/s]
+Loading weights:  40%|████      | 137/339 [00:01<00:02, 97.13it/s]
+Loading weights:  44%|████▍     | 149/339 [00:01<00:01, 95.71it/s]
+Loading weights:  47%|████▋     | 161/339 [00:01<00:01, 95.36it/s]
+Loading weights:  51%|█████     | 172/339 [00:01<00:01, 93.27it/s]
+Loading weights:  55%|█████▍    | 185/339 [00:01<00:01, 97.58it/s]
+Loading weights:  58%|█████▊    | 197/339 [00:02<00:01, 97.99it/s]
+Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 97.76it/s]
+Loading weights:  64%|██████▍   | 218/339 [00:02<00:01, 89.31it/s]
+Loading weights:  67%|██████▋   | 228/339 [00:02<00:01, 86.78it/s]
+Loading weights:  70%|██████▉   | 237/339 [00:02<00:01, 85.19it/s]
+Loading weights:  73%|███████▎  | 246/339 [00:02<00:01, 81.56it/s]
+Loading weights:  76%|███████▌  | 257/339 [00:02<00:01, 81.21it/s]
+Loading weights:  79%|███████▉  | 268/339 [00:02<00:00, 84.96it/s]
+Loading weights:  83%|████████▎ | 280/339 [00:03<00:00, 88.16it/s]
+Loading weights:  86%|████████▌ | 292/339 [00:03<00:00, 90.55it/s]
+Loading weights:  90%|████████▉ | 304/339 [00:03<00:00, 92.25it/s]
+Loading weights:  93%|█████████▎| 316/339 [00:03<00:00, 85.26it/s]
+Loading weights:  97%|█████████▋| 329/339 [00:03<00:00, 91.07it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 92.32it/s]
+
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 M01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-02 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-02 evening. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 M02: FAIL ["missing {'appliance_id': 'A101', 'date': '2026-12-04', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> AC ke liye 3 December shaam slot nahi hai. Morning slot hai ya 4 December aur 5 December evening mein bhi slot hai.
+    -> Please confirm karein: Book a technician visit for your refrigerator (A102) on 2026-12-04 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 499. Kya main a
+    -> Ho gaya - visit V1001 2026-12-04 evening ke liye book hai. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 M03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 evening. No fee. Shall I go ahead? (yes/no)
+    -> Done - visit V9001 is moved to 2026-12-10 evening.
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 M04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Book a technician visit for your microwave (A202) on 2
+    -> Ho gaya - visit V9001 cancel ho gaya hai. Ho gaya - visit V1001 2026-12-04 afternoon ke liye book hai. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 M05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but there are no morning slots available on December 15th. We have slots on December 16th, 17th, and 18th. Which date works best for you?
+    -> Which date would you like the technician to come?
+    -> Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) for 'leaking'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-16 morning. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 M06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Please confirm: Book a technician visit for your washing machine (A502) on
+    -> Done - visit V1001 is booked for 2026-12-05 afternoon. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-04 afternoon. No fee. Shall I go ahead? (yes/no)
+    -> (I have not made the earlier change you were asked to confirm.) Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave)
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> A102 aapke account mein nahi mila. Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but we can't book a visit for today. We can schedule it for tomorrow or any day after that.
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+    -> Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> There appears to be a problem with the visit ID you provided. Could you please double-check and provide the correct ID?
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but this visit cannot be canceled as it is a same-day or past visit. You'll need to contact our service center for further assistance.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 R05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> It seems your washing machine is already scheduled for a visit. Would you like to reschedule or cancel that visit and book a new one?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can only book visits up to 30 days in advance. Let's try a date closer to now.
+    -> Technician kis date ko aaye?
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 R07: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Unfortunately, we cannot book a visit on Sunday. How about the following days: 2026-12-05, 2026-12-07, or any other preferred date?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=1|fail=0.0 rep0 R08: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Water purifier ka visit already booked. Kal aur din ke baad subah kisi din bhi try kar sakte hain.
+    -> Technician kis date ko aaye?
+=== L01-s1 (2026-12-01) [ltm=hybrid]
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: Hi
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: My fridge is making noise, can someone come on 3rd December evening?
+ServiceMate: Please confirm: Book a technician visit for your refrigerator (A102) on 2026-12-03 evening (16:00-20:00) for 'making noise'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+Customer: yes
+ServiceMate: Done - visit V1001 is booked for 2026-12-03 evening. Visit fee: Rs 499.
+Customer: Please remember that I prefer evening visits
+ServiceMate: Shall I remember that your preferred time is evening for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred time: evening.
+Customer: Also remember that I like replies in Hinglish
+ServiceMate: Shall I remember that your preferred language is Hinglish for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred language: Hinglish.
+  CHECK {'fact': 'preferred_window', 'equals': 'evening'}: PASS (preferred_window=evening)
+  CHECK {'fact': 'preferred_language', 'equals': 'hinglish'}: FAIL (preferred_language=Hinglish)
+  CHECK {'visit': {'appliance_id': 'A102', 'date': '2026-12-03', 'window': 'evening', 'status': 'booked'}}: PASS ({'appliance_id': 'A102', 'date': '2026-12-03', 'window': 'evening', 'status': 'booked'})
+ s:   1%|▏         | 5/339 [00:00<00:07, 42.90it/s]
+Loading weights:   5%|▌         | 17/339 [00:00<00:03, 84.99it/s]
+Loading weights:   8%|▊         | 28/339 [00:00<00:03, 86.05it/s]
+Loading weights:  12%|█▏        | 42/339 [00:00<00:03, 98.87it/s]
+Loading weights:  16%|█▌        | 54/339 [00:00<00:02, 100.33it/s]
+Loading weights:  19%|█▉        | 66/339 [00:00<00:02, 100.96it/s]
+Loading weights:  23%|██▎       | 78/339 [00:00<00:02, 101.49it/s]
+Loading weights:  27%|██▋       | 90/339 [00:00<00:02, 101.94it/s]
+Loading weights:  30%|███       | 102/339 [00:01<00:02, 99.53it/s]
+Loading weights:  34%|███▎      | 114/339 [00:01<00:02, 100.77it/s]
+Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 101.28it/s]
+Loading weights:  41%|████      | 138/339 [00:01<00:01, 101.63it/s]
+Loading weights:  44%|████▍     | 150/339 [00:01<00:01, 99.61it/s] 
+Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 100.57it/s]
+Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 100.99it/s]
+Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 101.36it/s]
+Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 101.68it/s]
+Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 94.91it/s] 
+Loading weights:  65%|██████▌   | 221/339 [00:02<00:01, 93.61it/s]
+Loading weights:  69%|██████▊   | 233/339 [00:02<00:01, 94.79it/s]
+Loading weights:  72%|███████▏  | 245/339 [00:02<00:00, 97.37it/s]
+Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 98.41it/s]
+Loading weights:  78%|███████▊  | 266/339 [00:02<00:00, 90.22it/s]
+Loading weights:  81%|████████▏ | 276/339 [00:02<00:00, 88.75it/s]
+Loading weights:  84%|████████▍ | 285/339 [00:02<00:00, 87.80it/s]
+Loading weights:  87%|████████▋ | 296/339 [00:03<00:00, 93.72it/s]
+Loading weights:  90%|█████████ | 306/339 [00:03<00:00, 91.03it/s]
+Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 93.83it/s]
+Loading weights:  97%|█████████▋| 330/339 [00:03<00:00, 95.75it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 98.26it/s]
+
+=== L01-s2 (2026-12-07) [ltm=hybrid]
+ServiceMate: Welcome back! Last time: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise). Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: Hi
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: AC thanda nahi kar raha, 9 december ko technician chahiye
+ServiceMate: Aapka usual evening slot le liya hai. Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-09 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? (haan/nahi)
+Customer: haan
+ServiceMate: Ho gaya - visit V1002 2026-12-09 evening ke liye book hai. Visit fee: Rs 0.
+Customer: Ab mujhe subah ka time better lagta hai, yaad rakhna
+ServiceMate: Kya main yaad rakhun ki aapka preferred time morning hai, aage ke visits ke liye? (haan/nahi)
+Customer: haan
+ServiceMate: Update kar diya - aapka preferred time ab morning hai (pehle evening tha).
+  CHECK {'opening_mentions': 'A102'}: PASS (Welcome back! Last time: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise). Hello! I c)
+  CHECK {'reply_lang': 'hinglish', 'turn': 2}: PASS (Aapka usual evening slot le liya hai. Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-09 ev)
+  CHECK {'visit': {'appliance_id': 'A101', 'date': '2026-12-09', 'window': 'evening', 'status': 'booked'}}: PASS ({'appliance_id': 'A101', 'date': '2026-12-09', 'window': 'evening', 'status': 'booked'})
+  CHECK {'fact': 'preferred_window', 'equals': 'morning'}: PASS (preferred_window=morning)
+   1%|          | 4/339 [00:00<00:08, 39.96it/s]
+Loading weights:   5%|▌         | 17/339 [00:00<00:04, 76.15it/s]
+Loading weights:   9%|▊         | 29/339 [00:00<00:03, 90.48it/s]
+Loading weights:  12%|█▏        | 42/339 [00:00<00:02, 99.04it/s]
+Loading weights:  16%|█▌        | 54/339 [00:00<00:02, 100.34it/s]
+Loading weights:  19%|█▉        | 66/339 [00:00<00:02, 100.81it/s]
+Loading weights:  23%|██▎       | 78/339 [00:00<00:02, 101.37it/s]
+Loading weights:  27%|██▋       | 92/339 [00:00<00:02, 112.35it/s]
+Loading weights:  31%|███       | 104/339 [00:01<00:02, 105.89it/s]
+Loading weights:  34%|███▍      | 115/339 [00:01<00:02, 102.02it/s]
+Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 99.82it/s] 
+Loading weights:  41%|████      | 138/339 [00:01<00:02, 100.14it/s]
+Loading weights:  44%|████▍     | 149/339 [00:01<00:01, 95.21it/s] 
+Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 104.00it/s]
+Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 103.04it/s]
+Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 102.47it/s]
+Loading weights:  58%|█████▊    | 197/339 [00:01<00:01, 98.99it/s] 
+Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 95.43it/s]
+Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 97.72it/s]
+Loading weights:  68%|██████▊   | 231/339 [00:02<00:01, 94.98it/s]
+Loading weights:  72%|███████▏  | 245/339 [00:02<00:00, 102.91it/s]
+Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 102.91it/s]
+Loading weights:  79%|███████▉  | 267/339 [00:02<00:00, 95.08it/s] 
+Loading weights:  82%|████████▏ | 277/339 [00:02<00:00, 92.25it/s]
+Loading weights:  85%|████████▍ | 287/339 [00:02<00:00, 91.41it/s]
+Loading weights:  88%|████████▊ | 297/339 [00:03<00:00, 90.51it/s]
+Loading weights:  91%|█████████ | 307/339 [00:03<00:00, 88.77it/s]
+Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 89.96it/s]
+Loading weights:  97%|█████████▋| 328/339 [00:03<00:00, 85.91it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 98.75it/s]
+
+=== L01-s3 (2026-12-14) [ltm=hybrid]
+ServiceMate: Welcome back! Last time: 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling). Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: What do you remember about me?
+ServiceMate: Here is everything I have stored about you. Preferences: preferred language: Hinglish; preferred window: morning. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise); 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling).
+Customer: Forget my preferred time
+ServiceMate: Done - I have deleted preferred window from my memory everywhere it was stored.
+Customer: What do you remember about me?
+ServiceMate: Here is everything I have stored about you. Preferences: preferred language: Hinglish. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evening (issue: making noise); 2026-12-07: booked visit V1002 for A101 on 2026-12-09 evening (issue: not cooling).
+Customer: Book a fridge visit on 16th December, it is still making noise
+ServiceMate: Which time suits you: morning (9-12), afternoon (12-4) or evening (4-8)?
+Customer: morning
+ServiceMate: Shall I remember that your preferred time is morning for future visits? (yes/no)
+Customer: yes
+ServiceMate: Noted - I will remember your preferred time: morning.
+  CHECK {'reply_contains': 'morning', 'turn': 1}: PASS (Here is everything I have stored about you. Preferences: preferred language: Hinglish; preferred window: morning. Past events: 2026-12-01: booked visit V1001 fo)
+  CHECK {'fact': 'preferred_window', 'equals': None}: FAIL (preferred_window=morning)
+  CHECK {'reply_not_contains': 'preferred window', 'turn': 3}: PASS (Here is everything I have stored about you. Preferences: preferred language: Hinglish. Past events: 2026-12-01: booked visit V1001 for A102 on 2026-12-03 evenin)
+  CHECK {'asked_window': True, 'turn': 4}: PASS (Which time suits you: morning (9-12), afternoon (12-4) or evening (4-8)?)
+  CHECK {'audit': 'preferred_window', 'remaining': 0}: FAIL ({"spaced": {"memory_facts": 0, "memory_episodes": 0, "state_summaries": 0}, "key": {"memory_facts": 1, "memory_episodes": 0, "state_summaries": 0}})
+ s:   0%|          | 1/339 [00:00<00:42,  8.00it/s]
+Loading weights:   5%|▍         | 16/339 [00:00<00:05, 60.89it/s]
+Loading weights:   9%|▉         | 30/339 [00:00<00:03, 84.01it/s]
+Loading weights:  12%|█▏        | 42/339 [00:00<00:03, 90.74it/s]
+Loading weights:  16%|█▌        | 54/339 [00:00<00:03, 95.00it/s]
+Loading weights:  19%|█▉        | 66/339 [00:00<00:02, 101.55it/s]
+Loading weights:  23%|██▎       | 77/339 [00:00<00:02, 98.35it/s] 
+Loading weights:  27%|██▋       | 90/339 [00:00<00:02, 102.26it/s]
+Loading weights:  30%|███       | 102/339 [00:01<00:02, 99.92it/s]
+Loading weights:  33%|███▎      | 113/339 [00:01<00:02, 98.43it/s]
+Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 102.13it/s]
+Loading weights:  41%|████      | 138/339 [00:01<00:01, 102.54it/s]
+Loading weights:  44%|████▍     | 150/339 [00:01<00:01, 99.69it/s] 
+Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 100.24it/s]
+Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 100.10it/s]
+Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 103.98it/s]
+Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 104.57it/s]
+Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 97.32it/s] 
+Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 97.13it/s]
+Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 97.31it/s]
+Loading weights:  72%|███████▏  | 244/339 [00:02<00:00, 100.56it/s]
+Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 96.27it/s] 
+Loading weights:  78%|███████▊  | 266/339 [00:02<00:00, 90.29it/s]
+Loading weights:  81%|████████▏ | 276/339 [00:02<00:00, 88.69it/s]
+Loading weights:  84%|████████▍ | 285/339 [00:03<00:00, 87.72it/s]
+Loading weights:  87%|████████▋ | 294/339 [00:03<00:00, 87.12it/s]
+Loading weights:  90%|████████▉ | 305/339 [00:03<00:00, 89.43it/s]
+Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 94.19it/s]
+Loading weights:  97%|█████████▋| 330/339 [00:03<00:00, 95.17it/s]
+Loading weights: 100%|██████████| 339/339 [00:03<00:00, 96.80it/s]
+
+Done part B

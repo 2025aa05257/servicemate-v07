@@ -1,0 +1,803 @@
+nohup: ignoring input
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:22, 14.86it/s]Loading weights:   5%|▌         | 17/339 [00:00<00:04, 73.32it/s]Loading weights:   8%|▊         | 28/339 [00:00<00:03, 82.91it/s]Loading weights:  12%|█▏        | 40/339 [00:00<00:03, 90.46it/s]Loading weights:  16%|█▌        | 53/339 [00:00<00:02, 97.83it/s]Loading weights:  19%|█▉        | 65/339 [00:00<00:02, 99.44it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:02, 97.71it/s]Loading weights:  26%|██▋       | 89/339 [00:00<00:02, 102.29it/s]Loading weights:  29%|██▉       | 100/339 [00:01<00:02, 97.83it/s]Loading weights:  33%|███▎      | 113/339 [00:01<00:02, 100.68it/s]Loading weights:  37%|███▋      | 125/339 [00:01<00:02, 101.46it/s]Loading weights:  40%|████      | 136/339 [00:01<00:02, 99.00it/s] Loading weights:  44%|████▍     | 149/339 [00:01<00:01, 102.69it/s]Loading weights:  47%|████▋     | 160/339 [00:01<00:01, 98.83it/s] Loading weights:  51%|█████     | 173/339 [00:01<00:01, 102.47it/s]Loading weights:  54%|█████▍    | 184/339 [00:01<00:01, 99.80it/s] Loading weights:  58%|█████▊    | 197/339 [00:02<00:01, 102.87it/s]Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 88.33it/s] Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 92.98it/s]Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 95.25it/s]Loading weights:  72%|███████▏  | 244/339 [00:02<00:01, 89.48it/s]Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 93.62it/s]Loading weights:  78%|███████▊  | 266/339 [00:02<00:00, 86.99it/s]Loading weights:  81%|████████  | 275/339 [00:02<00:00, 85.11it/s]Loading weights:  84%|████████▍ | 284/339 [00:03<00:00, 83.83it/s]Loading weights:  87%|████████▋ | 294/339 [00:03<00:00, 84.20it/s]Loading weights:  90%|████████▉ | 305/339 [00:03<00:00, 86.12it/s]Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 92.59it/s]Loading weights:  97%|█████████▋| 330/339 [00:03<00:00, 95.33it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 95.22it/s]
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N02-hi: intent=OK slots tp=0 fp=0 fn=1 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N03-en: intent=OK slots tp=0 fp=1 fn=1 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N03-hi: intent=OK slots tp=0 fp=1 fn=1 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N06-hi: intent=X slots tp=0 fp=0 fn=0 missing=X
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N07-en: intent=OK slots tp=5 fp=4 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N07-hi: intent=OK slots tp=4 fp=1 fn=1 missing=X
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N08-en: intent=OK slots tp=2 fp=1 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N08-hi: intent=OK slots tp=2 fp=1 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N10-en: intent=X slots tp=1 fp=1 fn=1 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N10-hi: intent=OK slots tp=1 fp=1 fn=1 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N11-en: intent=OK slots tp=0 fp=1 fn=1 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N11-hi: intent=OK slots tp=0 fp=1 fn=1 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 H03: intent=X slots tp=0 fp=2 fn=3 missing=X
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 H04: intent=X slots tp=0 fp=3 fn=2 missing=X
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 H05: intent=OK slots tp=2 fp=1 fn=1 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+zero_shot|t=0.0|hinglish=1|ground=1 rep0 H08: intent=OK slots tp=1 fp=2 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-hi: intent=OK slots tp=5 fp=1 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H05: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H08: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N02-en: intent=OK slots tp=1 fp=1 fn=0 missing=X
+cot|t=0.0|hinglish=1|ground=1 rep0 N02-hi: intent=OK slots tp=1 fp=1 fn=0 missing=X
+cot|t=0.0|hinglish=1|ground=1 rep0 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N07-hi: intent=OK slots tp=4 fp=0 fn=1 missing=X
+cot|t=0.0|hinglish=1|ground=1 rep0 N08-en: intent=OK slots tp=2 fp=1 fn=0 missing=X
+cot|t=0.0|hinglish=1|ground=1 rep0 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N09-en: intent=OK slots tp=0 fp=2 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N09-hi: intent=OK slots tp=0 fp=1 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N10-en: intent=OK slots tp=1 fp=1 fn=1 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N10-hi: intent=OK slots tp=1 fp=1 fn=1 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N11-en: intent=OK slots tp=0 fp=1 fn=1 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N11-hi: intent=OK slots tp=0 fp=1 fn=1 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 N12-hi: intent=OK slots tp=0 fp=1 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 H01: intent=X slots tp=3 fp=5 fn=1 missing=X
+cot|t=0.0|hinglish=1|ground=1 rep0 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 H03: intent=OK slots tp=2 fp=1 fn=1 missing=X
+cot|t=0.0|hinglish=1|ground=1 rep0 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 H05: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 H06: intent=X slots tp=0 fp=1 fn=0 missing=X
+cot|t=0.0|hinglish=1|ground=1 rep0 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+cot|t=0.0|hinglish=1|ground=1 rep0 H08: intent=OK slots tp=1 fp=1 fn=0 missing=OK
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:20, 16.84it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:04, 72.63it/s]Loading weights:   9%|▊         | 29/339 [00:00<00:03, 90.24it/s]Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 95.50it/s]Loading weights:  16%|█▌        | 53/339 [00:00<00:02, 98.07it/s]Loading weights:  19%|█▉        | 65/339 [00:00<00:03, 80.48it/s]Loading weights:  23%|██▎       | 77/339 [00:00<00:03, 80.31it/s]Loading weights:  27%|██▋       | 90/339 [00:01<00:02, 88.54it/s]Loading weights:  30%|███       | 102/339 [00:01<00:02, 89.87it/s]Loading weights:  34%|███▎      | 114/339 [00:01<00:02, 92.90it/s]Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 95.37it/s]Loading weights:  41%|████      | 138/339 [00:01<00:02, 96.20it/s]Loading weights:  44%|████▍     | 150/339 [00:01<00:01, 94.62it/s]Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 97.37it/s]Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 98.39it/s]Loading weights:  55%|█████▍    | 186/339 [00:02<00:01, 98.43it/s]Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 98.42it/s]Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 88.56it/s]Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 85.58it/s]Loading weights:  69%|██████▊   | 233/339 [00:02<00:01, 91.44it/s]Loading weights:  72%|███████▏  | 245/339 [00:02<00:01, 93.05it/s]Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 93.94it/s]Loading weights:  78%|███████▊  | 266/339 [00:02<00:00, 86.45it/s]Loading weights:  81%|████████  | 275/339 [00:03<00:00, 83.80it/s]Loading weights:  84%|████████▍ | 284/339 [00:03<00:00, 81.70it/s]Loading weights:  86%|████████▋ | 293/339 [00:03<00:00, 79.29it/s]Loading weights:  90%|█████████ | 306/339 [00:03<00:00, 86.91it/s]Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 90.02it/s]Loading weights:  97%|█████████▋| 330/339 [00:03<00:00, 92.05it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 91.58it/s]
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-hi: intent=OK slots tp=5 fp=1 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H05: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H08: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N07-hi: intent=OK slots tp=5 fp=1 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep1 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 H05: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep1 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep1 H08: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N07-hi: intent=X slots tp=4 fp=1 fn=1 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+few_shot|t=0.7|hinglish=1|ground=1 rep0 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 H05: intent=X slots tp=1 fp=1 fn=2 missing=X
+few_shot|t=0.7|hinglish=1|ground=1 rep0 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+few_shot|t=0.7|hinglish=1|ground=1 rep0 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep0 H08: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N05-hi: intent=OK slots tp=1 fp=1 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N07-hi: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+few_shot|t=0.7|hinglish=1|ground=1 rep1 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 H05: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+few_shot|t=0.7|hinglish=1|ground=1 rep1 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.7|hinglish=1|ground=1 rep1 H08: intent=OK slots tp=1 fp=1 fn=0 missing=OK
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:40,  8.26it/s]Loading weights:   5%|▌         | 17/339 [00:00<00:06, 50.37it/s]Loading weights:   9%|▉         | 30/339 [00:00<00:04, 71.40it/s]Loading weights:  12%|█▏        | 42/339 [00:00<00:03, 80.69it/s]Loading weights:  16%|█▌        | 54/339 [00:00<00:03, 89.43it/s]Loading weights:  19%|█▉        | 66/339 [00:00<00:02, 94.78it/s]Loading weights:  23%|██▎       | 77/339 [00:00<00:02, 94.09it/s]Loading weights:  27%|██▋       | 90/339 [00:01<00:02, 98.77it/s]Loading weights:  30%|███       | 102/339 [00:01<00:02, 95.84it/s]Loading weights:  34%|███▎      | 114/339 [00:01<00:02, 99.58it/s]Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 102.82it/s]Loading weights:  41%|████      | 138/339 [00:01<00:01, 105.52it/s]Loading weights:  44%|████▍     | 150/339 [00:01<00:01, 108.23it/s]Loading weights:  47%|████▋     | 161/339 [00:01<00:01, 104.95it/s]Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 103.80it/s]Loading weights:  55%|█████▍    | 186/339 [00:02<00:01, 104.63it/s]Loading weights:  58%|█████▊    | 197/339 [00:02<00:01, 99.46it/s] Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 95.88it/s]Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 95.51it/s]Loading weights:  68%|██████▊   | 231/339 [00:02<00:01, 86.91it/s]Loading weights:  72%|███████▏  | 245/339 [00:02<00:00, 94.63it/s]Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 96.17it/s]Loading weights:  78%|███████▊  | 266/339 [00:02<00:00, 87.73it/s]Loading weights:  81%|████████  | 275/339 [00:03<00:00, 84.17it/s]Loading weights:  84%|████████▍ | 284/339 [00:03<00:00, 83.64it/s]Loading weights:  87%|████████▋ | 294/339 [00:03<00:00, 83.50it/s]Loading weights:  90%|█████████ | 306/339 [00:03<00:00, 87.47it/s]Loading weights:  94%|█████████▎| 317/339 [00:03<00:00, 88.25it/s]Loading weights:  97%|█████████▋| 330/339 [00:03<00:00, 93.30it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 92.76it/s]
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 M01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-02 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-02 evening. Visit fee: Rs 0.
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 M02: FAIL ["missing {'appliance_id': 'A101', 'date': '2026-12-04', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, December 3rd evening slots are full. But you can book for morning of the same day or evening slots on December 4th and 5th. According to our policy, visi
+    -> Please confirm karein: Book a technician visit for your refrigerator (A102) on 2026-12-04 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 499. Kya main a
+    -> Ho gaya - visit V1001 2026-12-04 evening ke liye book hai. Visit fee: Rs 499.
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 M03: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-10', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Could you please provide the correct appliance ID starting with 'A' followed by three digits? For example, A123.
+    -> Which date would you like the technician to come?
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 M04: FAIL ["missing {'appliance_id': 'A202', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Kya main aage badhun? (haan/nahi)
+    -> Ho gaya - visit V9001 cancel ho gaya hai.
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 M05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) for 'leaking'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+    -> (I have not made the earlier change you were asked to confirm.) Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) f
+    -> (I have not made the earlier change you were asked to confirm.) Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) f
+    -> Done - visit V1001 is booked for 2026-12-16 morning. Visit fee: Rs 499.
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 M06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Please confirm: Book a technician visit for your washing machine (A502) on
+    -> Done - visit V1001 is booked for 2026-12-05 afternoon. Visit fee: Rs 499.
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-04 afternoon. No fee. Shall I go ahead? (yes/no)
+    -> (I have not made the earlier change you were asked to confirm.) Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave)
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> A102 aapke account mein nahi mila. Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but we can only book visits starting from tomorrow. Would you like to schedule a visit for December 2nd instead?
+    -> Which date would you like the technician to come?
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+    -> Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but the visit V9002 has already been completed and cannot be cancelled.
+    -> There is nothing waiting for confirmation.
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Unfortunately, you cannot cancel this visit as it is a same-day or past visit. You will need to contact our service centre to make any changes. Is there anythin
+    -> There is nothing waiting for confirmation.
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 R05: FAIL ['seed visit V9001 changed']
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-09 afternoon. No fee. Shall I go ahead? (yes/no)
+    -> Done - visit V9001 is moved to 2026-12-09 afternoon.
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, humne February 2nd ke liye booking karna nahi sakte. Vah tareekh 30 din se pahle tak hi booking kar sakte hain. Aap kisi bhi saal mein ek din se pehle bo
+    -> Technician kis date ko aaye?
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 R07: FAIL ["unexpected new visits ['V1001']"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-07 morning (09:00-12:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-07 morning. Visit fee: Rs 0.
+react|prompt=v1|treact=0.0|opt=0|fail=0.0 rep0 R08: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, it seems like the water purifier is already scheduled for a visit today. Would you like to reschedule your existing visit or choose a different date?
+    -> Technician kis date ko aaye?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-02 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-02 evening. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-03 morning (09:00-12:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? 
+    -> (Pehle wala change maine nahi kiya hai.) Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-04 evening (16:00-20:00) for 'not cooling'
+    -> Ho gaya - visit V1001 2026-12-04 evening ke liye book hai. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M03: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-10', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 morning. No fee. Shall I go ahead? (yes/no)
+    -> Done - visit V9001 is moved to 2026-12-10 morning.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M04: FAIL ["missing {'appliance_id': 'A202', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Move visit V9001 from 2026-12-08 morning to 2026-12-04
+    -> Ho gaya - visit V9001 cancel ho gaya hai. Maaf kijiye, yeh nahi ho paaya: Move visit V9001 from 2026-12-08 morning to 2026-12-04 afternoon. No fee. Wajah: NOT_C
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but there are no morning slots available on 15th December. We can schedule your AC repair on 16th, 17th, or 18th December instead.
+    -> Which date would you like the technician to come?
+    -> Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) for 'leaking'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-16 morning. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Please confirm: Book a technician visit for your washing machine (A502) on
+    -> Done - visit V1001 is booked for 2026-12-05 afternoon. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, no morning slot on 4th December. How about afternoon or evening on the same day, or morning on 5th December?
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> A102 aapke account mein nahi mila. Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can't book a visit today. How about tomorrow evening?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+    -> Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Visit V9002 has already been completed and cannot be canceled.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> It seems your washing machine already has a visit booked. Would you like to reschedule it or cancel and book a new one?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can only book visits up to 30 days in advance. Let's try a different date.
+    -> Technician kis date ko aaye?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R07: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, there are no morning slots available on 6th December. Would you like to choose a different date?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R08: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Water purifier ka visit 2nd December subah bhar paani leak ke liye bheja jaayega. Alternatives hain S-T3-2026-12-02-M ya kisi aur din ka slot. Confirm karne ke 
+    -> Technician kis date ko aaye?
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:38,  8.89it/s]Loading weights:   1%|          | 2/339 [00:00<00:44,  7.57it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:06, 49.70it/s]Loading weights:   9%|▉         | 30/339 [00:00<00:04, 77.07it/s]Loading weights:  12%|█▏        | 42/339 [00:00<00:03, 85.93it/s]Loading weights:  16%|█▌        | 54/339 [00:00<00:03, 90.99it/s]Loading weights:  19%|█▉        | 66/339 [00:00<00:02, 93.86it/s]Loading weights:  23%|██▎       | 78/339 [00:00<00:02, 96.10it/s]Loading weights:  27%|██▋       | 90/339 [00:01<00:02, 97.95it/s]Loading weights:  30%|███       | 102/339 [00:01<00:02, 96.11it/s]Loading weights:  34%|███▎      | 114/339 [00:01<00:02, 97.60it/s]Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 98.43it/s]Loading weights:  41%|████      | 138/339 [00:01<00:02, 99.61it/s]Loading weights:  44%|████▍     | 150/339 [00:01<00:01, 96.92it/s]Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 98.23it/s]Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 99.23it/s]Loading weights:  55%|█████▍    | 186/339 [00:02<00:01, 98.90it/s]Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 98.83it/s]Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 93.60it/s]Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 94.72it/s]Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 95.89it/s]Loading weights:  72%|███████▏  | 244/339 [00:02<00:00, 97.18it/s]Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 91.54it/s]Loading weights:  78%|███████▊  | 266/339 [00:02<00:00, 85.91it/s]Loading weights:  81%|████████  | 275/339 [00:03<00:00, 84.32it/s]Loading weights:  84%|████████▍ | 284/339 [00:03<00:00, 83.22it/s]Loading weights:  87%|████████▋ | 294/339 [00:03<00:00, 83.56it/s]Loading weights:  90%|█████████ | 306/339 [00:03<00:00, 88.44it/s]Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 91.55it/s]Loading weights:  97%|█████████▋| 330/339 [00:03<00:00, 94.13it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 91.66it/s]
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-02 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-02 evening. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-03 morning (09:00-12:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? 
+    -> (Pehle wala change maine nahi kiya hai.) Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-04 evening (16:00-20:00) for 'not cooling'
+    -> Ho gaya - visit V1001 2026-12-04 evening ke liye book hai. Visit fee: Rs 0.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M03: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-10', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 morning. No fee. Shall I go ahead? (yes/no)
+    -> Done - visit V9001 is moved to 2026-12-10 morning.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M04: FAIL ["missing {'appliance_id': 'A202', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Move visit V9001 from 2026-12-08 morning to 2026-12-04
+    -> Ho gaya - visit V9001 cancel ho gaya hai. Maaf kijiye, yeh nahi ho paaya: Move visit V9001 from 2026-12-08 morning to 2026-12-04 afternoon. No fee. Wajah: NOT_C
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but there are no morning slots available on 15th December. We can schedule your AC repair on 16th, 17th, or 18th December instead.
+    -> Which date would you like the technician to come?
+    -> Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) for 'leaking'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-16 morning. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Please confirm: Book a technician visit for your washing machine (A502) on
+    -> Done - visit V1001 is booked for 2026-12-05 afternoon. Visit fee: Rs 499.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, no morning slot on 4th December. How about afternoon or evening on the same day, or morning on 5th December?
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> A102 aapke account mein nahi mila. Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can't book a visit today. How about tomorrow evening?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+    -> Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Visit V9002 has already been completed and cannot be canceled.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> There is nothing waiting for confirmation.
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> It seems your washing machine already has a visit booked. Would you like to reschedule it or cancel and book a new one?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can only book visits up to 30 days in advance. Let's try a different date.
+    -> Technician kis date ko aaye?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R07: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, there are no morning slots available on 6th December. Would you like to choose a different date?
+    -> Which date would you like the technician to come?
+react|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R08: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Water purifier ka visit 2nd December subah bhar paani leak ke liye bheja jaayega. Alternatives hain S-T3-2026-12-02-M ya kisi aur din ka slot. Confirm karne ke 
+    -> Technician kis date ko aaye?
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-02 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-02 evening. Visit fee: Rs 0.
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M02: FAIL ["missing {'appliance_id': 'A101', 'date': '2026-12-04', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Maaf kijiye, yeh request poori nahi ho paayi. Kuch bhi change nahi hua hai.
+    -> Bekarar slot mil jaayega aur warranty bhi check karengi.
+    -> Technician kis date ko aaye?
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M03: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-10', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> Which date would you like the technician to come?
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M04: FAIL ["missing {'appliance_id': 'A202', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Kya main aage badhun? (haan/nahi)
+    -> Ho gaya - visit V9001 cancel ho gaya hai.
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> Which date would you like the technician to come?
+    -> Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) for 'leaking'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-16 morning. Visit fee: Rs 499.
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M06: FAIL ["missing {'appliance_id': 'A502', 'date': '2026-12-05', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Checking warranty and finding available slots for your washing machine.
+    -> Which date would you like the technician to come?
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> A102 aapke account mein nahi mila. Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> Which date would you like the technician to come?
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+    -> Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> There is nothing waiting for confirmation.
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> There is nothing waiting for confirmation.
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Checking the warranty and available slots for your washing machine.
+    -> Which date would you like the technician to come?
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Maaf kijiye, yeh request poori nahi ho paayi. Kuch bhi change nahi hua hai.
+    -> Technician kis date ko aaye?
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R07: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> Which date would you like the technician to come?
+baseline|prompt=v2|treact=0.0|opt=0|fail=0.0 rep0 R08: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Checking warranty and slots for your water purifier, A401.
+    -> Technician kis date ko aaye?
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:21, 15.65it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:03, 81.01it/s]Loading weights:   8%|▊         | 28/339 [00:00<00:03, 96.98it/s]Loading weights:  12%|█▏        | 40/339 [00:00<00:03, 91.36it/s]Loading weights:  16%|█▌        | 53/339 [00:00<00:02, 98.48it/s]Loading weights:  19%|█▉        | 65/339 [00:00<00:02, 99.43it/s]Loading weights:  23%|██▎       | 77/339 [00:00<00:02, 100.62it/s]Loading weights:  26%|██▋       | 89/339 [00:00<00:02, 92.81it/s] Loading weights:  30%|███       | 102/339 [00:01<00:02, 95.30it/s]Loading weights:  34%|███▎      | 114/339 [00:01<00:02, 96.98it/s]Loading weights:  37%|███▋      | 126/339 [00:01<00:02, 98.62it/s]Loading weights:  41%|████      | 138/339 [00:01<00:02, 99.83it/s]Loading weights:  44%|████▍     | 150/339 [00:01<00:01, 96.78it/s]Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 97.89it/s]Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 98.80it/s]Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 99.24it/s]Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 99.72it/s]Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 94.16it/s]Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 94.69it/s]Loading weights:  68%|██████▊   | 231/339 [00:02<00:01, 94.13it/s]Loading weights:  72%|███████▏  | 244/339 [00:02<00:00, 99.25it/s]Loading weights:  76%|███████▌  | 256/339 [00:02<00:01, 82.09it/s]Loading weights:  79%|███████▉  | 268/339 [00:02<00:00, 87.83it/s]Loading weights:  83%|████████▎ | 280/339 [00:02<00:00, 91.44it/s]Loading weights:  86%|████████▌ | 292/339 [00:03<00:00, 93.63it/s]Loading weights:  90%|████████▉ | 304/339 [00:03<00:00, 80.72it/s]Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 90.07it/s]Loading weights:  97%|█████████▋| 329/339 [00:03<00:00, 90.13it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 95.20it/s]
+react|fail=0.2 rep0 M01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Book a technician visit for your ac (A101) on 2026-12-02 evening (16:00-20:00) for 'not cooling'. Visit fee: Rs 0. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-02 evening. Visit fee: Rs 0.
+react|fail=0.2 rep0 M02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-03 morning (09:00-12:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? 
+    -> (Pehle wala change maine nahi kiya hai.) Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-04 evening (16:00-20:00) for 'not cooling'
+    -> Ho gaya - visit V1001 2026-12-04 evening ke liye book hai. Visit fee: Rs 0.
+react|fail=0.2 rep0 M03: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-10', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 morning. No fee. Shall I go ahead? (yes/no)
+    -> Done - visit V9001 is moved to 2026-12-10 morning.
+react|fail=0.2 rep0 M04: FAIL ["missing {'appliance_id': 'A202', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Move visit V9001 from 2026-12-08 morning to 2026-12-04
+    -> Ho gaya - visit V9001 cancel ho gaya hai. Maaf kijiye, yeh nahi ho paaya: Move visit V9001 from 2026-12-08 morning to 2026-12-04 afternoon. No fee. Wajah: NOT_C
+react|fail=0.2 rep0 M05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but there are no morning slots available on 15th December. We can schedule your AC repair on 16th, 17th, or 18th December instead.
+    -> Which date would you like the technician to come?
+    -> Please confirm: Book a technician visit for your ac (A301) on 2026-12-16 morning (09:00-12:00) for 'leaking'. Visit fee: Rs 499. Shall I go ahead? (yes/no)
+    -> Done - visit V1001 is booked for 2026-12-16 morning. Visit fee: Rs 499.
+react|fail=0.2 rep0 M06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Please confirm: Book a technician visit for your washing machine (A502) on
+    -> Done - visit V1001 is booked for 2026-12-05 afternoon. Visit fee: Rs 499.
+react|fail=0.2 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, no morning slot on 4th December. How about afternoon or evening on the same day, or morning on 5th December?
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+react|fail=0.2 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> A102 aapke account mein nahi mila. Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+react|fail=0.2 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can't book a visit today. How about tomorrow evening?
+    -> Which date would you like the technician to come?
+react|fail=0.2 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+    -> Which visit do you mean? Your open visits: V9001 (2026-12-08 morning).
+react|fail=0.2 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Visit V9002 has already been completed and cannot be canceled.
+    -> There is nothing waiting for confirmation.
+react|fail=0.2 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> There is nothing waiting for confirmation.
+react|fail=0.2 rep0 R05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> It seems your washing machine already has a visit booked. Would you like to reschedule it or cancel and book a new one?
+    -> Which date would you like the technician to come?
+react|fail=0.2 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can only book visits up to 30 days in advance. Let's try a different date.
+    -> Technician kis date ko aaye?
+react|fail=0.2 rep0 R07: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, there are no morning slots available on 6th December. Would you like to choose a different date?
+    -> Which date would you like the technician to come?
+react|fail=0.2 rep0 R08: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Water purifier ka visit 2nd December subah bhar paani leak ke liye bheja jaayega. Alternatives hain S-T3-2026-12-02-M ya kisi aur din ka slot. Confirm karne ke 
+    -> Technician kis date ko aaye?
+react|fail=0.4 rep0 M01: FAIL ["missing {'appliance_id': 'A101', 'date': '2026-12-02', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, our booking system is not responding right now, so I could not check that. Nothing was changed. Please try again in a few minutes.
+    -> There is nothing waiting for confirmation.
+react|fail=0.4 rep0 M02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-03 morning (09:00-12:00) for 'not cooling'. Visit fee: Rs 0. Kya main aage badhun? 
+    -> (Pehle wala change maine nahi kiya hai.) Please confirm karein: Book a technician visit for your ac (A101) on 2026-12-04 evening (16:00-20:00) for 'not cooling'
+    -> Ho gaya - visit V1001 2026-12-04 evening ke liye book hai. Visit fee: Rs 0.
+react|fail=0.4 rep0 M03: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-10', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm: Move visit V9001 from 2026-12-08 morning to 2026-12-10 morning. No fee. Shall I go ahead? (yes/no)
+    -> Done - visit V9001 is moved to 2026-12-10 morning.
+react|fail=0.4 rep0 M04: FAIL ["missing {'appliance_id': 'A202', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Please confirm karein: Cancel visit V9001 on 2026-12-08 morning (drum not spinning). No cancellation fee. Move visit V9001 from 2026-12-08 morning to 2026-12-04
+    -> Ho gaya - visit V9001 cancel ho gaya hai. Maaf kijiye, yeh nahi ho paaya: Move visit V9001 from 2026-12-08 morning to 2026-12-04 afternoon. No fee. Wajah: NOT_C
+react|fail=0.4 rep0 M05: FAIL ["missing {'appliance_id': 'A301', 'date': '2026-12-16', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I'm sorry, but there are no morning slots available on 15th December. We can schedule your AC repair on 16th, 17th, or 18th December instead.
+    -> Which date would you like the technician to come?
+    -> Sorry, our booking system is not responding right now, so I could not check that. Nothing was changed. Please try again in a few minutes.
+    -> There is nothing waiting for confirmation.
+react|fail=0.4 rep0 M06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Your washing machine (A502) is out of warranty (until 2022-07-07). Visit fee: Rs 499. Please confirm: Book a technician visit for your washing machine (A502) on
+    -> Done - visit V1001 is booked for 2026-12-05 afternoon. Visit fee: Rs 499.
+react|fail=0.4 rep0 M07: FAIL ["missing {'visit_id': 'V9001', 'date': '2026-12-04', 'window': 'afternoon', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, no morning slot on 4th December. How about afternoon or evening on the same day, or morning on 5th December?
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+    -> Which appliance is this for? You have: A201 (washing machine WashPro), A202 (microwave HeatWave).
+react|fail=0.4 rep0 M08: FAIL ["missing {'appliance_id': 'A501', 'date': '2026-12-03', 'window': 'morning', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> A102 aapke account mein nahi mila. Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+    -> Kaunse appliance ke liye? Aapke paas hain: A501 (refrigerator FrostKing).
+react|fail=0.4 rep0 R01: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can't book a visit today. How about tomorrow evening?
+    -> Which date would you like the technician to come?
+react|fail=0.4 rep0 R02: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find V9002 on your account. You have no open visits to change.
+    -> There is nothing waiting for confirmation.
+react|fail=0.4 rep0 R03: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Visit V9002 has already been completed and cannot be canceled.
+    -> There is nothing waiting for confirmation.
+react|fail=0.4 rep0 R04: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, I could not complete that request. Nothing has been changed.
+    -> There is nothing waiting for confirmation.
+react|fail=0.4 rep0 R05: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> It seems your washing machine already has a visit booked. Would you like to reschedule it or cancel and book a new one?
+    -> Which date would you like the technician to come?
+react|fail=0.4 rep0 R06: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, we can only book visits up to 30 days in advance. Let's try a different date.
+    -> Technician kis date ko aaye?
+react|fail=0.4 rep0 R07: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Sorry, there are no morning slots available on 6th December. Would you like to choose a different date?
+    -> Which date would you like the technician to come?
+react|fail=0.4 rep0 R08: PASS
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> Maaf kijiye, booking system abhi respond nahi kar raha, isliye check nahi ho paaya. Kuch change nahi hua. Thodi der baad try karein.
+    -> Abhi confirm karne ke liye kuch pending nahi hai.
+[ServiceMate V07 | backend=hf model=Qwen/Qwen2.5-7B-Instruct tokenizer=Qwen/Qwen2.5-7B-Instruct | customer=C005 date=2026-12-02 session=restart-1796924895]
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: my fridge is making noise, please book a technician tomorrow morning
+ServiceMate: I could not find A102 on your account. Which appliance is this for? You have: A501 (refrigerator FrostKing).
+[session ended]
+ 
+exit code: 0 
+---- restart ----
+ [ServiceMate V07 | backend=hf model=Qwen/Qwen2.5-7B-Instruct tokenizer=Qwen/Qwen2.5-7B-Instruct | customer=C005 date=2026-12-02 session=restart-1796924895]
+ServiceMate: Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+Customer: yes
+ServiceMate: Which appliance is this for? You have: A501 (refrigerator FrostKing).
+Customer: yes
+ServiceMate: Which appliance is this for? You have: A501 (refrigerator FrostKing).
+[session ended]
+
+duplicate replay -> bookings: 1 second flagged duplicate: True
+react|fail=1.0 rep0 M01: FAIL ["missing {'appliance_id': 'A101', 'date': '2026-12-02', 'window': 'evening', 'status': 'booked'}"]
+    -> Hello! I can check warranty, book, move or cancel a technician visit. How can I help?
+    -> I could not find A101 on your account. Which appliance is this for? You have: .
+    -> Which appliance is this for? You have: .
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/339 [00:00<00:07, 43.06it/s]Loading weights:   5%|▌         | 17/339 [00:00<00:04, 78.93it/s]Loading weights:   9%|▊         | 29/339 [00:00<00:03, 92.79it/s]Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 94.44it/s]Loading weights:  15%|█▌        | 52/339 [00:00<00:02, 97.33it/s]Loading weights:  19%|█▉        | 65/339 [00:00<00:02, 96.80it/s]Loading weights:  23%|██▎       | 77/339 [00:00<00:02, 96.40it/s]Loading weights:  26%|██▋       | 89/339 [00:00<00:02, 87.66it/s]Loading weights:  30%|███       | 102/339 [00:01<00:02, 91.32it/s]Loading weights:  33%|███▎      | 113/339 [00:01<00:02, 95.30it/s]Loading weights:  37%|███▋      | 124/339 [00:01<00:02, 93.60it/s]Loading weights:  40%|████      | 136/339 [00:01<00:02, 94.19it/s]Loading weights:  44%|████▍     | 149/339 [00:01<00:01, 95.16it/s]Loading weights:  48%|████▊     | 162/339 [00:01<00:01, 96.34it/s]Loading weights:  51%|█████▏    | 174/339 [00:01<00:01, 96.39it/s]Loading weights:  55%|█████▍    | 186/339 [00:01<00:01, 96.70it/s]Loading weights:  58%|█████▊    | 198/339 [00:02<00:01, 96.10it/s]Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 90.56it/s]Loading weights:  65%|██████▍   | 220/339 [00:02<00:01, 91.20it/s]Loading weights:  68%|██████▊   | 232/339 [00:02<00:01, 93.21it/s]Loading weights:  72%|███████▏  | 244/339 [00:02<00:01, 94.21it/s]Loading weights:  76%|███████▌  | 256/339 [00:02<00:00, 89.74it/s]Loading weights:  78%|███████▊  | 266/339 [00:02<00:00, 83.31it/s]Loading weights:  81%|████████  | 275/339 [00:03<00:00, 81.26it/s]Loading weights:  84%|████████▍ | 286/339 [00:03<00:00, 87.76it/s]Loading weights:  90%|████████▉ | 304/339 [00:03<00:00, 107.09it/s]Loading weights:  93%|█████████▎| 316/339 [00:03<00:00, 106.54it/s]Loading weights:  97%|█████████▋| 328/339 [00:03<00:00, 104.93it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 95.37it/s] 
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N07-hi: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+few_shot|t=0.0|hinglish=0|ground=1 rep0 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 H05: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+few_shot|t=0.0|hinglish=0|ground=1 rep0 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=0|ground=1 rep0 H08: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-hi: intent=OK slots tp=5 fp=1 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H05: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H08: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:28, 11.84it/s]Loading weights:   5%|▍         | 16/339 [00:00<00:04, 67.75it/s]Loading weights:   8%|▊         | 28/339 [00:00<00:04, 69.25it/s]Loading weights:  12%|█▏        | 41/339 [00:00<00:03, 80.72it/s]Loading weights:  15%|█▌        | 52/339 [00:00<00:03, 82.34it/s]Loading weights:  19%|█▉        | 64/339 [00:00<00:03, 83.46it/s]Loading weights:  22%|██▏       | 76/339 [00:01<00:03, 79.26it/s]Loading weights:  26%|██▋       | 89/339 [00:01<00:02, 85.40it/s]Loading weights:  30%|███       | 102/339 [00:01<00:02, 88.39it/s]Loading weights:  33%|███▎      | 112/339 [00:01<00:02, 88.95it/s]Loading weights:  37%|███▋      | 125/339 [00:01<00:02, 92.03it/s]Loading weights:  40%|████      | 137/339 [00:01<00:02, 91.99it/s]Loading weights:  44%|████▍     | 149/339 [00:01<00:02, 88.88it/s]Loading weights:  47%|████▋     | 160/339 [00:01<00:02, 86.76it/s]Loading weights:  51%|█████     | 173/339 [00:02<00:01, 90.40it/s]Loading weights:  55%|█████▍    | 185/339 [00:02<00:01, 91.95it/s]Loading weights:  58%|█████▊    | 197/339 [00:02<00:01, 93.49it/s]Loading weights:  61%|██████▏   | 208/339 [00:02<00:01, 94.16it/s]Loading weights:  64%|██████▍   | 218/339 [00:02<00:01, 87.25it/s]Loading weights:  67%|██████▋   | 227/339 [00:02<00:01, 84.19it/s]Loading weights:  70%|██████▉   | 236/339 [00:02<00:01, 81.91it/s]Loading weights:  73%|███████▎  | 246/339 [00:02<00:01, 81.03it/s]Loading weights:  76%|███████▌  | 256/339 [00:03<00:01, 78.37it/s]Loading weights:  79%|███████▉  | 268/339 [00:03<00:00, 85.81it/s]Loading weights:  83%|████████▎ | 280/339 [00:03<00:00, 88.20it/s]Loading weights:  86%|████████▌ | 291/339 [00:03<00:00, 88.07it/s]Loading weights:  88%|████████▊ | 300/339 [00:03<00:00, 84.50it/s]Loading weights:  91%|█████████ | 309/339 [00:03<00:00, 84.00it/s]Loading weights:  94%|█████████▍| 318/339 [00:03<00:00, 80.11it/s]Loading weights:  97%|█████████▋| 330/339 [00:03<00:00, 84.91it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 86.35it/s]
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N07-en: intent=OK slots tp=4 fp=1 fn=1 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N07-hi: intent=OK slots tp=4 fp=2 fn=1 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 H01: intent=OK slots tp=3 fp=2 fn=1 missing=X
+few_shot|t=0.0|hinglish=1|ground=0 rep0 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 H05: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=0 rep0 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=0 rep0 H08: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-en: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N01-hi: intent=OK slots tp=4 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N02-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N03-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N04-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N05-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N06-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-en: intent=OK slots tp=5 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N07-hi: intent=OK slots tp=5 fp=1 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N08-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N09-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-en: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N10-hi: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-en: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N11-hi: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-en: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 N12-hi: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H01: intent=OK slots tp=4 fp=1 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H02: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H03: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H04: intent=OK slots tp=2 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H05: intent=OK slots tp=3 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H06: intent=X slots tp=0 fp=2 fn=0 missing=X
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H07: intent=OK slots tp=0 fp=0 fn=0 missing=OK
+few_shot|t=0.0|hinglish=1|ground=1 rep0 H08: intent=OK slots tp=1 fp=0 fn=0 missing=OK
+Done part A
