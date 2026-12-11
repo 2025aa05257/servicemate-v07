@@ -2,7 +2,7 @@
 
 The model is stateless; everything it needs is rebuilt each turn from this
 object. It is saved to SQLite after every turn *and after every ReAct step*,
-so an interrupted task resumes after a restart (Task 3d).
+so an interrupted task resumes after a restart (Task 3d). 
 """
 from __future__ import annotations
 
