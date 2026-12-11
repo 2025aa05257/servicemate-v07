@@ -3,7 +3,7 @@
 Budget = CONTEXT_BUDGET (default 4096) of which REPLY_RESERVE (512) is kept
 for the model's output. Sections and their priority:
 
-  mandatory : system prompt, tool definitions, task state, current message
+  mandatory : system prompts, tool definitions, task state, current message
   optional  : long-term memory items (ranked), STM summary, recent turns
               (newest first)
 
@@ -13,7 +13,7 @@ priority strategy (default): fill mandatory parts, then add optional parts in
   remaining memory - until the budget is full. What did not fit is logged.
 fifo strategy (alternative): concatenate memory + summary + history in time
   order and cut tokens from the FRONT until it fits (the classic "truncate the
-  oldest context" approach). Cheap, but it drops memory first.
+  oldest context" approach). Cheap, but it drops memory firstly.
 """
 from __future__ import annotations
 

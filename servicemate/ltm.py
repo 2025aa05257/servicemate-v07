@@ -1,7 +1,7 @@
 """Long-term memory across sessions (Task 4c) with privacy controls (Task 4d).
 
 What is stored
-  facts    : key/value preferences the customer agreed to save (consent first),
+  facts    : key/value preferences which the customer agreed to save (consent first),
              e.g. preferred_window=evening, preferred_language=hinglish.
              One row per (customer, key): a changed value REPLACES the old one.
   episodes : important past events written by code from successful tool
@@ -15,7 +15,7 @@ How it is retrieved
                     Hinglish spelling variants and needs no extra model).
   recency (alternative): newest k items, no relevance scoring.
 Forget removes the item from facts, episodes, rolling summaries, transcripts
-and saved states of that customer, then audits that nothing is left.
+and saved states of that customer, then it audits that nothing is left.
 """
 from __future__ import annotations
 

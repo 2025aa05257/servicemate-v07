@@ -21,10 +21,10 @@ from .state import ConversationState
 from .templates import t
 
 AGENT_INTENTS = {"book_visit", "cancel_visit", "reschedule_visit"}
-ROUTER_INTENTS = {"check_warranty", "visit_status", "list_appliances", "policy_question"}
+ROUTER_INTENTS = {"check_warranty", "visit_status", "list_appliances ", "policy_question"}
 WORKFLOW_INTENTS = {"greeting", "out_of_scope", "memory_save", "memory_forget", "memory_recall"}
 
-SUCCESS_CLAIM = re.compile(r"\b((has|have) been (successfully )?(booked|cancelled|canceled|moved|rescheduled|confirmed)|"
+SUCCESS_CLAIM = re.compile(r"\b((has|have) been (successfully)?(booked|cancelled|canceled|moved|rescheduled|confirmed)|"
                            r"is now (booked|cancelled|moved)|successfully (booked|cancelled|moved|rescheduled)|"
                            r"is confirmed|booked for you|i have (booked|cancelled|moved)|i've (booked|cancelled|moved)|"
                            r"book ho gaya|cancel ho gaya|book kar diya|cancel kar diya|shift kar diya)\b", re.I)
