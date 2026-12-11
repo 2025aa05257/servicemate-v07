@@ -5,7 +5,7 @@ Code-level support, not just prompt text:
                      romanised-Hindi lexicon + script check; stored in state.
   2. gloss()       - finds Hinglish words that carry slot meaning (kal, shaam,
                      cancel kar do...) and returns English hints that are 
-                     injected into the NLU prompt. 
+                     injected into the NLU prompt.  
   3. is_yes/is_no  - confirmation words in both languages (haan, ji, theek hai,
                      nahi, mat karo...) so confirmations are never mis-read.
   4. reply language- templates and the response prompt mirror the customer's
