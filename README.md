@@ -86,6 +86,3 @@ To reproduce a run, record the following. `run_all.sh` saves `pip freeze` and `n
 - "What do you remember about me?" is answered directly from the memory tables.
 - Every query is filtered by the logged-in customer's ID, which never comes from the LLM.
 - Names, phone numbers, emails, addresses and customer IDs are redacted (or hashed) before logging.
-
-## AI assistance
-This project was developed with help from an AI assistant (Claude), as disclosed in the report. Each team member reviewed, ran and is able to explain the parts they own.
