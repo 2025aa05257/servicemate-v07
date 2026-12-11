@@ -1,7 +1,7 @@
 """Own improvement (Task 6): deterministic date/time grounding.
 
 LLMs are unreliable at turning "kal shaam", "next Friday" or "3rd" into a
-calendar date relative to the *session date*. This module resolves such
+calendar date relative to the *session date*. This module resolves such 
 expressions in code; the resolved value is used to check / override the LLM's
 date slot (see nlu.py). Works for English and Hinglish.
 """
