@@ -3,7 +3,7 @@
 Task 2b: TurnUnderstanding is the structured output; three prompting methods
           (zero_shot, few_shot, cot) are selectable via SM_NLU_METHOD.
 Task 2c: every model output is checked in code for FORMAT (JSON + pydantic
-          schema) and BUSINESS RULES (dates, ownership, supported types).
+          schema) and BUSINESS RULES (dates, ownership, supported types). 
           Recovery ladder: local repair -> one re-ask with the error list ->
           rule-based fallback parser. Each step is logged.
 Task 6:   Hinglish glosses are injected (lang.py) and dates are grounded in
