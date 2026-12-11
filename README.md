@@ -16,6 +16,7 @@ python -m servicemate.db --reset                        # synthetic data -> data
 SM_BACKEND=mock pytest -q tests/test_unit.py            # 9 unit tests, no GPU needed
 ```
 
+
 On **BITS Prayogshala** (GPU), use the Hugging Face backend:
 ```bash
 export SM_BACKEND=hf SM_MODEL=Qwen/Qwen2.5-7B-Instruct   # ~16 GB GPU in bf16; add SM_LOAD_4BIT=1 for <16 GB
