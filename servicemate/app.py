@@ -1,6 +1,6 @@
 """Command-line chat UI.
 
-  python -m servicemate.app --customer C001 --date 2026-12-01 --session s1-C001
+  python -m servicemate.app --customer C001 --date 2026-12-01 --session s1-C001 
   python -m servicemate.app --customer C001 --date 2026-12-01 --session s1-C001 --script tests/demo.txt
 
 Each run is a fresh program start; long-term memory and saved conversation
